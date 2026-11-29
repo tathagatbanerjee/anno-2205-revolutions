@@ -20,7 +20,7 @@ As a separate count check, Windows System.Xml loaded 33 of the 50 mod XML files 
 
 ## Whole-file XML validation
 
-The following table records the upstream snapshot before the first cleanup. After correcting 14 include files, the current worktree has 3 of 50 XML files failing the same strict validator. The source revision remains the upstream comparison point; the local changes are documented below.
+The following table records the upstream snapshot before the first cleanup. After the subsequent cleanup, all 50 mod XML files pass strict validation in the current worktree. The source revision remains the upstream comparison point; the local changes are documented below.
 
 The Node fast-xml-parser validator reports that 17 of 50 mod XML files are not well-formed XML. All 31 selected matching extracted baseline XML files passed this same check. The table shows only the first reported error in each file, so other errors may remain. The game could use a tolerant or custom loader, and observed startup does not establish that every included file loads successfully.
 
@@ -56,7 +56,15 @@ Both fast-xml-parser and Windows System.Xml parse the three corrected files. The
 
 Eight more includes had an extra final `</Groups>`, and three lacked the closing root `</Group>`. Their current versions now parse with both fast-xml-parser and Windows System.Xml. Together with the first three, all 14 edited files contain 34 captured asset blocks; their contents match the original repository revision after normalizing line endings. Only container endings and the two stray openings were changed.
 
-The remaining three files are English and German localization and `produktion.xml`. The localization files contain bare ampersands; the production file has more complicated group boundaries. These require a separate review. Valid XML does not prove the game accepts the file or that gameplay issues are fixed. The corrections have not been installed into the game.
+At that point, the remaining three files were English and German localization and `produktion.xml`. Their subsequent cleanup is documented below. Valid XML does not prove the game accepts the file or that gameplay issues are fixed. The corrections have not been installed into the game.
+
+## Production and localization cleanup
+
+The selected base-game building configuration places `Facilities` and `Facility Modules` as sibling groups below `Production`. The mod's production file prematurely closed its parent groups before `Facility Modules`; those closures were moved to the end so the groups follow the same relationship. All eight captured production asset blocks are unchanged. This is a structural correction based on the base-game pattern; game behavior remains untested.
+
+The English and German localization files contained 8 and 14 bare ampersands respectively, all in text nodes. They were encoded as `&amp;`, which preserves the decoded XML text. No other text was intentionally changed.
+
+After these corrections both fast-xml-parser and Windows System.Xml accept all 50 mod XML files. System.Xml's GUID-bearing asset counts now match the original scanner for all 50 files and all 31 selected same-path baselines. Re-running the structured comparison produced the same 364 asset records and matching recorded field differences as the pre-cleanup output. This validates counts and unchanged captured differences, not archive priority, omitted content or in-game behavior. The changes have not been installed into the game.
 
 ## Other coverage gaps
 

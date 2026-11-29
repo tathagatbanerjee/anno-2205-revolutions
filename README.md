@@ -49,7 +49,7 @@ The exact changes are being investigated. See the [gameplay comparison](working/
 
 ## Reported issues
 
-The current fork includes XML structure corrections in 14 included configuration files. They pass XML parsing with their captured asset definitions preserved; their behavior in game has not yet been tested. The production configuration and two localization files still need XML review.
+The current fork includes XML structure corrections, escaped localization text, and a correction to the Space Nutrition Factory description. All 50 mod XML files pass strict XML parsing, and the corrected asset definitions and decoded localization text were preserved. The changes have not yet been tested in game.
 
 - A player reported that a failed solar-panel placement can leave an invisible collision area. They reported that reloading the game cleared it. [Issue #12](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English/issues/12)
 - A player reported mod buildings disappearing from an existing save's build menu while remaining available in a new save. The cause is unconfirmed. [Issue #11](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English/issues/11)

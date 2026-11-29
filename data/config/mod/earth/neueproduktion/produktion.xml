@@ -825,10 +825,6 @@
                    </Group>
                  </Groups>
                </Group>
-             </Groups>
-           </Group>
-          </Groups>
-          </Group>
             <Group>
               <Name>Facility Modules</Name>
               <UseParentGUIDRange>1</UseParentGUIDRange>
@@ -1257,3 +1253,6 @@
       </Groups>
     </Group>
   </Groups>
+    </Group>
+  </Groups>
+</Group>

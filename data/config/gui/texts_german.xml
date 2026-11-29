@@ -401,7 +401,7 @@
     </Text>
 	<Text>
       <GUID>14500082</GUID>
-      <Text>Braucht Biokost und Mondeis, um daraus Nahrungspacks zu produzieren. Die Nahrung der Astronauten.</Text>
+      <Text>Braucht Biokost und Monderträgen, um daraus Nahrungspacks zu produzieren. Die Nahrung der Astronauten.</Text>
     </Text>
 	<Text>
       <GUID>14500084</GUID>
@@ -453,23 +453,23 @@
    </Text>  
      <Text>  
    <GUID>20008002</GUID>
-   <Text>Anntenen, Generatoren & Energie</Text>
+   <Text>Anntenen, Generatoren &amp; Energie</Text>
      </Text>
    <Text> 
    <GUID>20008003</GUID>
-   <Text>verschiene Anntenen, Generatoren & Energiegeräte mit C Durchschalten.</Text>
+   <Text>verschiene Anntenen, Generatoren &amp; Energiegeräte mit C Durchschalten.</Text>
    </Text>  
       <Text>  
    <GUID>20008004</GUID>
-   <Text>Kisten & Lager</Text>
+   <Text>Kisten &amp; Lager</Text>
      </Text>
    <Text> 
    <GUID>20008005</GUID>
-   <Text>verschiedene Kisten & Lagerboxen mit C Durchschalten.</Text>
+   <Text>verschiedene Kisten &amp; Lagerboxen mit C Durchschalten.</Text>
    </Text>  
       <Text>  
    <GUID>20008006</GUID>
-   <Text>Lampen & Lichter</Text>
+   <Text>Lampen &amp; Lichter</Text>
      </Text>
    <Text> 
    <GUID>20008007</GUID>
@@ -477,19 +477,19 @@
    </Text>   
       <Text>  
    <GUID>20008008</GUID>
-   <Text>Zäune & Fahnen</Text>
+   <Text>Zäune &amp; Fahnen</Text>
      </Text>
    <Text> 
    <GUID>20008009</GUID>
-   <Text>verschiedene Zäune & Fahnen mit C Durchschalten.</Text>
+   <Text>verschiedene Zäune &amp; Fahnen mit C Durchschalten.</Text>
    </Text>
       <Text>  
    <GUID>20008010</GUID>
-   <Text>Büsche, Bäumer & Gräser.</Text>
+   <Text>Büsche, Bäumer &amp; Gräser.</Text>
      </Text>
    <Text> 
    <GUID>20008011</GUID>
-   <Text>verschiedene Büsche, Bäumer & Gräser mit C Durchschalten.</Text>
+   <Text>verschiedene Büsche, Bäumer &amp; Gräser mit C Durchschalten.</Text>
    </Text>   
       <Text>  
    <GUID>20008012</GUID>
@@ -509,19 +509,19 @@
    </Text>   
       <Text>  
    <GUID>20008016</GUID>
-   <Text>Steine, Felsspaten, Untergründe & ähnliches mit C Durchschalten.</Text>
+   <Text>Steine, Felsspaten, Untergründe &amp; ähnliches mit C Durchschalten.</Text>
      </Text>
    <Text> 
    <GUID>20008017</GUID>
-   <Text>verschiedene Stein, Felspalten, Untergründe & ähnliches mit C Durchschalten.</Text>
+   <Text>verschiedene Stein, Felspalten, Untergründe &amp; ähnliches mit C Durchschalten.</Text>
    </Text>   
        <Text>  
    <GUID>20008018</GUID>
-   <Text>Fahrzeuge & ähnliches</Text>
+   <Text>Fahrzeuge &amp; ähnliches</Text>
      </Text>
    <Text> 
    <GUID>20008019</GUID>
-   <Text>verschiedene Fahrzeuge & ähnliches mit C Durchschalten.</Text>
+   <Text>verschiedene Fahrzeuge &amp; ähnliches mit C Durchschalten.</Text>
    </Text> 
    <Text>  
    <GUID>20008020</GUID>
@@ -541,7 +541,7 @@
     </Text>
     <Text>
       <GUID>20008024</GUID>
-      <Text>Zier Firmen-Hauptquartier & Module</Text>
+      <Text>Zier Firmen-Hauptquartier &amp; Module</Text>
     </Text>	
     <Text>
       <GUID>20008025</GUID>

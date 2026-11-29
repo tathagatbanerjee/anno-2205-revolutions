@@ -25,9 +25,9 @@ This list tracks issues found in the English Revolutions files and reported by p
 
 ### Space Nutrition Factory descriptions disagree with its inputs
 
-- **Evidence** — factory `14100082` lists Organic Food and `MoonCrops`, but its `BuildingDescriptionText` points to `14500082`, which says Organic Food and Moon Ice. Another text entry, `103482`, mentions Rice and Moon Ice, but its relationship to this factory is unconfirmed.
-- **Next investigation** — align the directly referenced description with the actual inputs after checking the game's localization resolution. The `MoonCrops` good maps to the English name Moon Crops in the mod's localization.
-- **Status** — discrepancy confirmed in files; no fix applied.
+- **Evidence** — factory `14100082` lists Organic Food and `MoonCrops`, but its `BuildingDescriptionText` points to `14500082`, whose original text said Organic Food and Moon Ice. Another text entry, `103482`, mentions Rice and Moon Ice, but its relationship to this factory is unconfirmed.
+- **Next investigation** — verify that the corrected description is displayed by the game and investigate whether text ID `103482` is used for this building. The `MoonCrops` good maps to Moon Crops in English and Monderträge in German.
+- **Status** — English and German text `14500082` now refers to Moon Crops. The text change has not been tested in game.
 
 ### Installation check and localization precedence
 
@@ -73,12 +73,13 @@ This list tracks issues found in the English Revolutions files and reported by p
 
 - **Evidence** - a whole-file XML validator reports errors in 17 of 50 mod XML files, including bare ampersands in English and German text, mismatched group boundaries, and unmatched trailing `Asset` openings in the Elevator and Trials files. All 31 selected matching extracted baseline XML files pass the same check. See [method validation](method-validation.md) for the first error in each file.
 - **Next investigation** - map each file to its include and intended nesting, identify all errors rather than just the first, and determine a minimal correction. Check the game loader before assuming any particular reported issue is caused by these errors.
-- **Status** - container cleanup applied to 14 included files. Both XML validators parse those files, and 34 captured asset blocks remain unchanged. Three files still fail strict validation: the two localization files and production configuration. Game-loader impact remains unverified.
+- **Status** - container cleanup applied to 14 included files; production groups were aligned with the base-game hierarchy, and bare ampersands were escaped in both localization files. All 50 mod XML files now pass both XML parsers. Captured asset blocks and decoded localization text were preserved. Game-loader impact remains unverified.
 
 ### Duplicate Superalloys upgrade cost on the Temperate tier 4 estate
 
 - **Evidence** - residence `1000194` has two `Superalloys` elements, each with amount `10000`, inside the same `UpgradeCost` block. The selected baseline asset has no corresponding block.
-- **Next investigation** - establish the XML schema and loader behavior, compare related residence upgrade costs, and determine whether one entry is accidental or a different good was intended before changing it.
+- **Related records** - the preceding Temperate estate tiers each use a single Superalloys element where one is present: tier 2 has raw `4000` and tier 3 has `8000`. The selected baseline tier 4 estate has no `UpgradeCost` block, so it does not reveal the intended tier 4 materials or amount.
+- **Next investigation** - establish the XML schema and loader behavior, then determine whether one entry is accidental or another good was intended before changing it.
 - **Status** - duplicate confirmed in files; the effective charged cost is unknown.
 
 ### Duplicate rice entry in news-ticker goods

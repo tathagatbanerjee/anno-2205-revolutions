@@ -2,6 +2,12 @@
 
 ## 2026-11-29
 
+- Compared the duplicated Superalloys upgrade entry with the preceding estate tiers and baseline.
+
+- Corrected the English and German Space Nutrition Factory descriptions to name their configured Moon Crops input.
+
+- Corrected production group nesting and escaped localization ampersands; validated all XML files and reran the asset comparison.
+
 - Corrected trailing XML containers in eleven additional included configuration files; verified all 14 corrected files and preserved 34 captured asset blocks.
 
 - Corrected stray XML tags in the Elevator, Trials Fusion Arcade and Bus Stop include files; recorded independent parsing and preservation checks.

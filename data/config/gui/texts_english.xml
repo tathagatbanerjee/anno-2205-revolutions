@@ -401,7 +401,7 @@
     </Text>
 	<Text>
       <GUID>14500082</GUID>
-      <Text>Uses organic food and moon ice to produce sustenance packs needed by your employees.</Text>
+      <Text>Uses organic food and Moon Crops to produce sustenance packs needed by your employees.</Text>
     </Text>
 	<Text>
       <GUID>14500084</GUID>
@@ -445,11 +445,11 @@
    </Text>  
      <Text>  
    <GUID>20008002</GUID>
-   <Text>Antennas, Generators & Energy Devices</Text>
+   <Text>Antennas, Generators &amp; Energy Devices</Text>
      </Text>
    <Text> 
    <GUID>20008003</GUID>
-   <Text>Various Antennas, Generators & Energy Devices.</Text>
+   <Text>Various Antennas, Generators &amp; Energy Devices.</Text>
    </Text>  
       <Text>  
    <GUID>20008004</GUID>
@@ -457,7 +457,7 @@
      </Text>
    <Text> 
    <GUID>20008005</GUID>
-   <Text>Various Crates & Storageboxes.</Text>
+   <Text>Various Crates &amp; Storageboxes.</Text>
    </Text>  
       <Text>  
    <GUID>20008006</GUID>
@@ -465,15 +465,15 @@
      </Text>
    <Text> 
    <GUID>20008007</GUID>
-   <Text>Various Lamps & Lights.</Text>
+   <Text>Various Lamps &amp; Lights.</Text>
    </Text>   
       <Text>  
    <GUID>20008008</GUID>
-   <Text>Fences & Banners</Text>
+   <Text>Fences &amp; Banners</Text>
      </Text>
    <Text> 
    <GUID>20008009</GUID>
-   <Text>Various Fences & Banners.</Text>
+   <Text>Various Fences &amp; Banners.</Text>
    </Text>
       <Text>  
    <GUID>20008010</GUID>
@@ -501,11 +501,11 @@
    </Text>   
       <Text>  
    <GUID>20008016</GUID>
-   <Text>Stones & Rocks</Text>
+   <Text>Stones &amp; Rocks</Text>
      </Text>
    <Text> 
    <GUID>20008017</GUID>
-   <Text>Various Stones & Rocks.</Text>
+   <Text>Various Stones &amp; Rocks.</Text>
    </Text>   
        <Text>  
    <GUID>20008018</GUID>
