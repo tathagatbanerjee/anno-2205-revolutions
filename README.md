@@ -19,7 +19,9 @@ Revolutions expands Anno 2205 with new goods and production chains, buildings an
 
 ## Check the mod is working
 
-The upstream instructions mention a Revolutions loading screen. One player reported that the screen did not appear even though the mod was working. In a new corporation, check the rice farm's output. That player reported rice with the mod installed and organic food in the base game. [Installation discussion](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English/issues/1)
+During startup, look for a loading screen headed **Anno 2205 Revolution Mod v1.8** with a credit for Geniuswas's English translation. We observed this screen on a Steam installation with the mod enabled, confirming that the game loaded the mod's startup content.
+
+One player reported that the screen did not appear even though the mod was working. As another check, inspect the rice farm's output in a new corporation. That player reported rice with the mod installed and organic food in the base game. [Installation discussion](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English/issues/1)
 
 ## Gameplay changes
 

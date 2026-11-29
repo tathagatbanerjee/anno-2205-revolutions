@@ -2,6 +2,8 @@
 
 ## 2026-11-29
 
+- Documented the observed Revolutions startup screen and the alternative rice-farm check.
+- Removed an unused GitHub Linguist attribute that targeted a nonexistent `app/` directory.
 - Reworked the README around installation, gameplay, reported issues and removal.
 
 - Renamed the root README to use the project's uppercase filename convention.
