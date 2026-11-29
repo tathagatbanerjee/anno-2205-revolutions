@@ -128,25 +128,26 @@ This list tracks issues found in the English Revolutions files and reported by p
 - **Change made** - removed the two annotated duplicates and retained one of each. The resulting goods sequence matches the selected baseline list.
 - **Status** - list cleaned and statically checked. The original loader's deduplication or weighting behavior remains unknown.
 
-## Reported gameplay issues
+## Historical reports, not validated on this fork
 
 ### Solar-panel placement can leave a collision area
 
 - **Evidence** — a player reports a failed placement can leave an invisible obstruction and that reloading clears it. [Upstream issue](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English/issues/12)
 - **Next investigation** — reproduce the issue and inspect placement, blocking and model definitions.
-- **Status** — externally reported; not reproduced here.
+- **Status** - historical upstream report; not treated as an active issue for this fork unless reproduced. It has not been verified fixed.
 
 ### Mod buildings missing in an existing save
 
 - **Evidence** — a player reports buildings missing from an older save's build menu while available in a new save. [Upstream issue](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English/issues/11)
 - **Configuration lead** - several population levels replace their `BuildingsBottom` lists with ornament or fortification categories. The relationship to the reported issue is unproven.
 - **Next investigation** - trace those lists and unlocks, and establish save and version history and mod load state.
-- **Status** — externally reported; cause and fix unknown.
+- **Status** - historical upstream report; not treated as an active issue for this fork unless reproduced. It has not been verified fixed.
 
-## Possible enhancement
+## Chosen gameplay change
 
 ### Functional Orbit workshop limits
 
-- **Evidence** — functional workshop definitions retain build-permission requirements. All five workshop-shaped ornament definitions specify zero Knowledge output and omit the `RequiresBuildPermission` cost field. Players report the ornaments do not produce expertise.
-- **Next investigation** — document the actual limit and intended design. Changing it is a gameplay choice and should be evaluated separately from correcting an error.
-- **Status** — behaviour under investigation; no change selected.
+- **Evidence** - upstream functional workshops require permission item `12000058` (Orbital Workshop Kit), distinct from the Orbital Module Kit. The selected baseline and upstream science files each contain ten research-effect grants of raw `4096` for that item. The workshop-shaped ornaments specify zero Knowledge output.
+- **Change made** - at the user's request, set `RequiresBuildPermission` to `0` and removed `PermissionCost` on all five functional workshops. Their construction costs, output, unlocks and placement configuration remain unchanged.
+- **Sanity check** - the 80 research records have 130 direct prerequisite references, all resolved within the research file. Under their configured OR-prerequisite relationships, all 80 are reachable from five starting records. All 96 direct research-effect references also resolve in the science file. All 80 research-node configurations match the selected baseline; the mod changes some referenced effect values.
+- **Status** - the separate workshop-kit requirement is disabled in configuration. Exact limits, shield-boundary enforcement, research availability and behavior remain unverified in game. Normal unlocks, astronauts, construction resources, Expertise costs and any engine-level restrictions may still apply.

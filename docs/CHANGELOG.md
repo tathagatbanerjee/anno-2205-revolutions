@@ -2,6 +2,9 @@
 
 ## 2026-11-29
 
+- Disabled the workshop-kit requirement for all five functional Orbit workshops and checked the research dependency graph.
+- Marked old upstream gameplay reports as historical and unverified on the changed fork.
+
 - Aligned Pristine Land text, normalized Heavy Snowfall and Orbit kit factors, and removed duplicate ticker goods.
 
 - Resolved the remaining duplicate English text entries using base-game UI context and traced the separate Vacuum packing station description.

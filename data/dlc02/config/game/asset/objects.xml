@@ -834,8 +834,7 @@
                           <Amount>25</Amount>
                         </Item>
                       </ItemCosts>
-                      <RequiresBuildPermission>1</RequiresBuildPermission>
-                      <PermissionCost>12000058</PermissionCost>
+                      <RequiresBuildPermission>0</RequiresBuildPermission>
                     </Cost>
                     <Object>
                       <Variations>
@@ -1021,8 +1020,7 @@
                           <Amount>25</Amount>
                         </Item>
                       </ItemCosts>
-                      <RequiresBuildPermission>1</RequiresBuildPermission>
-                      <PermissionCost>12000058</PermissionCost>
+                      <RequiresBuildPermission>0</RequiresBuildPermission>
                     </Cost>
                     <Object>
                       <Variations>
@@ -1209,8 +1207,7 @@
                           <Amount>25</Amount>
                         </Item>
                       </ItemCosts>
-                      <RequiresBuildPermission>1</RequiresBuildPermission>
-                      <PermissionCost>12000058</PermissionCost>
+                      <RequiresBuildPermission>0</RequiresBuildPermission>
                     </Cost>
                     <Object>
                       <Variations>
@@ -1397,8 +1394,7 @@
                           <Amount>25</Amount>
                         </Item>
                       </ItemCosts>
-                      <RequiresBuildPermission>1</RequiresBuildPermission>
-                      <PermissionCost>12000058</PermissionCost>
+                      <RequiresBuildPermission>0</RequiresBuildPermission>
                     </Cost>
                     <Object>
                       <Variations>
@@ -1585,8 +1581,7 @@
                           <Amount>25</Amount>
                         </Item>
                       </ItemCosts>
-                      <RequiresBuildPermission>1</RequiresBuildPermission>
-                      <PermissionCost>12000058</PermissionCost>
+                      <RequiresBuildPermission>0</RequiresBuildPermission>
                     </Cost>
                     <Object>
                       <Variations>
