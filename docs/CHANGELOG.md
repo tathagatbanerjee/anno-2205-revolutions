@@ -2,6 +2,12 @@
 
 ## 2026-11-29
 
+- Corrected trailing XML containers in eleven additional included configuration files; verified all 14 corrected files and preserved 34 captured asset blocks.
+
+- Corrected stray XML tags in the Elevator, Trials Fusion Arcade and Bus Stop include files; recorded independent parsing and preservation checks.
+
+- Cross-checked asset counts with an independent XML parser and tested a scanner that reports incomplete asset tags.
+
 - Audited the comparison method, recorded XML validation problems and marked the existing asset coverage as provisional.
 
 - Audited industry classifications, goods category labels and industry-dominance quest unlock actions.

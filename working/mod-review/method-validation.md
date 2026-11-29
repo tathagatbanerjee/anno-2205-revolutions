@@ -12,7 +12,15 @@ The scanner validates and parses individual closed outer `Asset` blocks, compare
 
 As an independent spot check, Windows System.Xml parsed both selected video files and selected the Ubisoft intro asset by GUID. It confirmed `CanBeSkipped` 0 to 1 and `FadeOutDuration` 4096 to 32. A second System.Xml spot check confirmed the Agriculture workshop optional-input amounts and output modifiers for Sustenance Packs, Antibiotics and Moon Crops against the selected data17 files. These are two samples, not validation of all checked records. No self-closing `Asset` tags were found in the 50 mod XML files. The scanner's tag-matching and ignored metadata rules still need broader adversarial tests.
 
+## Independent scanner audit
+
+A second local scanner was written to report unmatched opening and closing asset tags, recognize self-closing asset tags, and ignore asset-like text in comments and CDATA. Six small edge-case checks passed. Running it over all 50 mod XML files retained the same captured asset-block and GUID counts as the original scanner and explicitly flagged the unmatched openings in `lift.xml` and `trails.xml`. This is evidence about the captured blocks, not proof that the surrounding files load correctly or that no definitions are missing.
+
+As a separate count check, Windows System.Xml loaded 33 of the 50 mod XML files and all 31 selected same-path baselines. For each successfully loaded file, an XPath count of asset records with a standard GUID matched the original scanner's count. System.Xml rejected the other 17 mod files, so this test cannot independently validate their asset counts. These are count comparisons only: field values, archive priority and engine behavior still require their own checks. The alternative scanner and full comparison outputs remain local research tools.
+
 ## Whole-file XML validation
+
+The following table records the upstream snapshot before the first cleanup. After correcting 14 include files, the current worktree has 3 of 50 XML files failing the same strict validator. The source revision remains the upstream comparison point; the local changes are documented below.
 
 The Node fast-xml-parser validator reports that 17 of 50 mod XML files are not well-formed XML. All 31 selected matching extracted baseline XML files passed this same check. The table shows only the first reported error in each file, so other errors may remain. The game could use a tolerant or custom loader, and observed startup does not establish that every included file loads successfully.
 
@@ -37,6 +45,18 @@ The Node fast-xml-parser validator reports that 17 of 50 mod XML files are not w
 | `data/config/mod/special/zierelemente/zierelemente.xml` | Unclosed tag 'Group'. | 1 |
 
 The English and German localization files contain bare ampersands in text; the first English occurrence is `Antennas, Generators & Energy Devices`. Some asset include files have mismatched or missing container closures; `lift.xml` and `trails.xml` each have a trailing unmatched `Asset` opening. The production file is reported as having multiple roots. These are standards-level findings, not proof of a game-load failure or its cause. Before changing them, compare the intended group nesting and references and check for repeated errors after each correction.
+
+## First configuration cleanup
+
+The include registry `data/config/mod/verteiler.xml` references the Elevator (`lift.xml`), Trials Fusion Arcade (`trails.xml`) and Bus Stop (`bushaltestelle.xml`) files. Each contained an extra final `</Groups>`; the Elevator and Trials files also had a stray `<Asset>` immediately before `</Assets>`. Removing those tags balances the existing root and group nesting without changing the text of any enclosed asset definition.
+
+Both fast-xml-parser and Windows System.Xml parse the three corrected files. The enclosed asset block in each was compared byte-for-byte at the text level with its pre-cleanup content and preserved. The count of files failing strict validation fell from 17 to 14. The game loader and actual placement behavior were not tested. These corrections have not been deployed to the installed game.
+
+## Further container corrections
+
+Eight more includes had an extra final `</Groups>`, and three lacked the closing root `</Group>`. Their current versions now parse with both fast-xml-parser and Windows System.Xml. Together with the first three, all 14 edited files contain 34 captured asset blocks; their contents match the original repository revision after normalizing line endings. Only container endings and the two stray openings were changed.
+
+The remaining three files are English and German localization and `produktion.xml`. The localization files contain bare ampersands; the production file has more complicated group boundaries. These require a separate review. Valid XML does not prove the game accepts the file or that gameplay issues are fixed. The corrections have not been installed into the game.
 
 ## Other coverage gaps
 

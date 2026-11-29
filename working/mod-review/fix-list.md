@@ -73,7 +73,7 @@ This list tracks issues found in the English Revolutions files and reported by p
 
 - **Evidence** - a whole-file XML validator reports errors in 17 of 50 mod XML files, including bare ampersands in English and German text, mismatched group boundaries, and unmatched trailing `Asset` openings in the Elevator and Trials files. All 31 selected matching extracted baseline XML files pass the same check. See [method validation](method-validation.md) for the first error in each file.
 - **Next investigation** - map each file to its include and intended nesting, identify all errors rather than just the first, and determine a minimal correction. Check the game loader before assuming any particular reported issue is caused by these errors.
-- **Status** - non-well-formed XML confirmed by one standards-oriented validator; game-loader impact and suitable corrections remain unverified.
+- **Status** - container cleanup applied to 14 included files. Both XML validators parse those files, and 34 captured asset blocks remain unchanged. Three files still fail strict validation: the two localization files and production configuration. Game-loader impact remains unverified.
 
 ### Duplicate Superalloys upgrade cost on the Temperate tier 4 estate
 

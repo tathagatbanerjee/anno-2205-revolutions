@@ -135,9 +135,7 @@
                 <FeedbackController />
               </Values>
             </Asset>
-            <Asset>
           </Assets>
         </Group>
       </Groups>
     </Group>
-  </Groups>

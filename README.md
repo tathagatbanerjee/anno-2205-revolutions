@@ -49,6 +49,8 @@ The exact changes are being investigated. See the [gameplay comparison](working/
 
 ## Reported issues
 
+The current fork includes XML structure corrections in 14 included configuration files. They pass XML parsing with their captured asset definitions preserved; their behavior in game has not yet been tested. The production configuration and two localization files still need XML review.
+
 - A player reported that a failed solar-panel placement can leave an invisible collision area. They reported that reloading the game cleared it. [Issue #12](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English/issues/12)
 - A player reported mod buildings disappearing from an existing save's build menu while remaining available in a new save. The cause is unconfirmed. [Issue #11](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English/issues/11)
 - Some Orbit research descriptions in the English files retain the base-game kit and shield-radius numbers while the mod's effect fields specify larger values. The exact displayed and in-game behaviour still needs verification. See the [Orbit comparison](working/mod-review/gameplay-comparison.md#orbit).
