@@ -1,3 +1,10 @@
+# Anno 2205 Revolutions
+
+This project is a fork of [Geniuswas's English translation](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English) of Annothek's Revolutions Universus mod. It aims to document the mod's gameplay changes and investigate fixes. The original mod and translation credits and installation notes follow below.
+
+Project documentation is in [docs](docs/README.md), and ongoing investigation is in [working](working/README.md). The initial fork retains the upstream mod files.
+
+---
 Anno 2205
 Revolutions Mod English Translated v1.0 by Geniuswas
 
