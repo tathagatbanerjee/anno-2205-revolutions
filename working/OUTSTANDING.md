@@ -9,7 +9,7 @@ This list contains work still open for the current fork. Completed fixes and the
 - [ ] Review remaining localization, non-asset XML structures, includes and graphics references, including the availability of referenced game models and textures.
 - [ ] Resolve raw value scales and inherited defaults where possible, and reconcile the player-facing README with the completed review.
 - [ ] Review and improve French, Spanish, Polish and Russian translations and their English fallbacks; test language loading and integration in game.
-- [ ] Establish redistribution rights for the mod and game-derived localization before publishing a 1.9 package.
+- [ ] Establish redistribution rights for the mod and game-derived localization included in the published 1.9 package.
 
 ## Installation and gameplay verification
 

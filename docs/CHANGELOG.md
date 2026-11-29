@@ -2,6 +2,8 @@
 
 ## 2026-11-29
 
+- Published the 1.9 package and updated installation links; recorded outstanding redistribution and in-game checks. See [details](changelog/2026.11.29/2026.11.29.74.md).
+
 - Archived the review, refreshed project documentation and startup credits, built a local 1.9 package and added generated localization with English fallbacks. See [details](changelog/2026.11.29/2026.11.29.73.md).
 
 - Renamed mod-owned XML folders and files to consistent English names, updated includes and added an XML and reference checker.

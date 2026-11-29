@@ -5,13 +5,13 @@ Revolutions expands Anno 2205 with new production chains, population needs, buil
 ## Compatibility
 
 - Windows installation of Anno 2205. The mod contains changes for Tundra, Orbit, Frontiers and the free content updates; the complete DLC requirements have not yet been verified.
-- English and German are included. A locally generated package also supports French, Spanish (Spain), Polish and Russian: 46 changed entries have translations, while 102 use the English value, including language-neutral references. These translations have not been independently reviewed or tested in game.
+- The release includes English and German, plus French, Spanish (Spain), Polish and Russian. For each of the four additional languages, 46 changed entries have translations and 102 use the English value, including language-neutral references. These translations have not been independently reviewed or tested in game.
 - Back up your saves and any existing installation `data` folder before installing or updating.
 - Version 1.9 changes are based on file analysis and have not yet been validated in game.
 
 ## Install
 
-1. Obtain `anno-2205-revolutions-1.9.zip`. **The 1.9 release has not yet been published**; the local package can be built using the [release runbook](docs/runbooks/releasing.md). Check [GitHub Releases](https://github.com/tathagatbanerjee/anno-2205-revolutions/releases) for future releases.
+1. Download [anno-2205-revolutions-1.9.zip](https://github.com/tathagatbanerjee/anno-2205-revolutions/releases/download/v1.9/anno-2205-revolutions-1.9.zip) from the [1.9 release](https://github.com/tathagatbanerjee/anno-2205-revolutions/releases/tag/v1.9). Download the named ZIP, not the automatically generated source-code archives.
 2. Extract the ZIP to a short path such as `C:\temp\anno`. It contains a single `data` folder with the mod files.
 3. Locate the game's installation folder using Steam's **Properties > Installed Files > Browse**, or the equivalent Ubisoft Connect option. Back up any existing `data` folder and inspect conflicts with other mods before merging.
 4. Copy the package's `data` folder into the game installation folder, next to `Bin` and `maindata`.
