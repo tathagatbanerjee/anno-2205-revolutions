@@ -70,3 +70,7 @@ Run `powershell -NoProfile -File scripts/validate-mod.ps1` from the repository r
 ## Credits
 
 Revolutions Mod "Universus" v1.8 was created by Annothek. Geniuswas published the [English translation](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English), on which this fork is based. Version 1.9 is maintained in this fork by Tathagat Banerjee. The upstream README reserves rights to the original creator.
+
+## License
+
+This fork is offered under the [MIT License](LICENSE) to the extent of the rights held by its contributors. The license does not grant rights in third-party material: the upstream Revolutions mod, its translation and Anno 2205 game content remain subject to their respective owners' rights. Redistribution permissions for that material have not been verified.

@@ -2,6 +2,8 @@
 
 ## 2026-11-29
 
+- Added an MIT license for this fork, while noting the unresolved rights in upstream and game material. See [details](changelog/2026.11.29/2026.11.29.76.md).
+
 - Changed the 1.9 release to the date-based tag `2026.11.29.1` and recorded a successful local startup-screen check. See [details](changelog/2026.11.29/2026.11.29.75.md).
 
 - Published the 1.9 package and updated installation links; recorded outstanding redistribution and in-game checks. See [details](changelog/2026.11.29/2026.11.29.74.md).
