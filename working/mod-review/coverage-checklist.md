@@ -1,13 +1,13 @@
 # Asset review coverage checklist
 
-This checklist tracks the 364 changed, added or missing asset records in [the asset inventory](asset-inventory.md), identified by file and asset ID. It is a conservative audit of the existing comparison, not a measure of all mod files or of verified gameplay.
+This checklist tracks the original snapshot of 364 changed, added or missing asset records in [the asset inventory](asset-inventory.md), identified by file and asset ID. The Rice unlock was subsequently restored and ten unresolved references were removed, so a fresh local comparison now reports 363 records; this checklist retains the original record as reviewed history. It is a conservative audit of the existing comparison, not a measure of all mod files or of verified gameplay.
 
 - [x] means the detected fields for this record have been reviewed against the local comparison and summarized in the [gameplay comparison](gameplay-comparison.md), with unresolved behavior identified where needed. It does not mean the game behavior has been verified or that a fix has been made.
 - [ ] means the record still needs a complete field-by-field audit for this checklist. Some unchecked records already have partial or substantial coverage in the guide.
 
 The comparison uses the highest-numbered matching extracted base-game archive, whose effective precedence still needs verification. Records newly added to a file may be defined elsewhere; inspect their definitions and references. Whole-list changes require checking individual members. GUI text, structures outside asset blocks, omitted source files, inheritance, numeric units and engine behavior are not counted here. Keep extracted game files and full raw diffs outside the repository.
 
-**Provisional:** whole-file XML validation exposed malformed containers and two unmatched asset openings that the block scanner did not report. After XML cleanup, an independent parser count check matches the scanner for all 50 mod files and 31 selected baselines; the rerun reports the same 364 asset changes. This checks counts and recorded fields, not archive priority, omitted content or engine behavior. The audited count tracks review of captured differences, not validation of the files themselves. See [method validation](method-validation.md).
+**Provisional:** whole-file XML validation exposed malformed containers and two unmatched asset openings that the block scanner did not report. After XML cleanup, an independent parser count check matches the scanner for all 50 mod files and 31 selected baselines; the post-XML-cleanup rerun reported the same 364 asset changes. A later rerun after restoring Rice and removing the ten references reports 363. This checks counts and recorded fields, not archive priority, omitted content or engine behavior. The audited count tracks review of captured differences, not validation of the files themselves. See [method validation](method-validation.md).
 
 **Checklist progress: 364 of 364 records audited.** This is a conservative recount, not a percentage of the complete mod analysis.
 

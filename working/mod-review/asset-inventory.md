@@ -1,6 +1,6 @@
 # Asset comparison inventory
 
-This generated inventory lists identified asset-block differences against the highest-numbered extracted matching game archive from data0 through data18. It is a navigation aid for the ongoing review, not a complete gameplay changelog.
+This generated inventory records the original 364-record analysis snapshot, before the Rice unlock was restored. It lists identified asset-block differences against the highest-numbered extracted matching game archive from data0 through data18. It is a navigation aid for the ongoing review, not a complete gameplay changelog.
 
 The scanner only validates captured closed asset blocks. Whole-file validation found malformed XML and unmatched asset openings in some mod files, so this inventory is provisional; see [method validation](method-validation.md).
 

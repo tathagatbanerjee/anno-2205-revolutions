@@ -2,6 +2,10 @@
 
 ## 2026-11-29
 
+- Removed ten unresolved early unlock references while preserving the corresponding buildings and their actual modules.
+
+- Restored Rice to the Temperate settlement unlock action and documented the ten unresolved IDs' matching building-ID pattern.
+
 - Corrected the Overclocker English description to name its configured building target.
 
 - Corrected the Fine Vintage sector-effect name and description using its configured targets and German text.

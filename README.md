@@ -29,7 +29,7 @@ The mod adds production chains for Organic Food, Fine Food, Sustenance Packs and
 
 The factory unlock configuration lists 200 Workers for Organic Food, 2,500 Operators for Fine Food, 150 Miners for Sustenance Packs and 3,000 Scientists for Thermal Shells. These are global population counters, and other prerequisites may apply.
 
-The Moon's Aeroponic Farm has an earlier configured unlock, moving from 150 Officers to 150 Miners in the compared game files. Three Frontiers ornament triggers also move from Synthetic-population thresholds to one Temperate Worker; see the [unlock comparison](working/mod-review/gameplay-comparison.md#unlock-configuration).
+The fork restores the base-game Rice unlock in the Temperate settlement trigger; the runtime result has not been tested. The Moon's Aeroponic Farm has an earlier configured unlock, moving from 150 Officers to 150 Miners in the compared game files. Three Frontiers ornament triggers also move from Synthetic-population thresholds to one Temperate Worker; see the [unlock comparison](working/mod-review/gameplay-comparison.md#unlock-configuration).
 
 The mod also adds small service buildings, regional stock markets, ornament groups and Solar Panel Arrays for Temperate, Arctic, Moon and Tundra regions. Their configured population unlocks are listed in the [gameplay comparison](working/mod-review/gameplay-comparison.md#added-service-and-solar-buildings).
 

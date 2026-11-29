@@ -101,15 +101,15 @@ This list tracks issues found in the English Revolutions files and reported by p
 
 ### Rice removed from the Temperate settlement unlock action
 
-- **Evidence** - the mod removes Rice good `2001002` from the `UnlockAssets` list of settlement trigger `2002351`. The good has an empty `Locked` block. The selected game `Goods` template also has an empty `Locked` block, so neither specifies `DefaultLockedState`. No other reference to its ID was found in the mod's `balancing_unlock_trigger.xml`.
-- **Next investigation** - trace inherited defaults and other game or mod unlock paths to determine whether Rice is still available as intended. Do not assume the removed action is necessary without that context.
-- **Status** - file difference confirmed; in-game impact unknown.
+- **Evidence** - the upstream mod removed Rice good `2001002` from settlement trigger `2002351` while retaining the other two goods. The selected base game explicitly unlocks Rice there; both the good and the selected game `Goods` template have empty `Locked` blocks with no explicit `DefaultLockedState`. Early population needs and the Rice Farm still use Rice, and no replacement action was found in the inspected mod unlock file.
+- **Change made** - restored the base-game Rice entry to that existing settlement action. No other action or condition was changed.
+- **Status** - configuration restored to the selected base-game action and statically checked; actual game behavior remains unverified.
 
 ### Unresolved early Temperate unlock references
 
-- **Evidence** - trigger `2001157` adds ten even-numbered IDs from `14400090` to `14400108`. Their definitions were not found in the mod tree or in the locally extracted configuration files.
-- **Next investigation** - search additional game archive contents and mod history for the IDs, then determine whether they are valid, obsolete or unintended before changing the trigger.
-- **Status** - unresolved references; absence from the complete game data is not established.
+- **Evidence** - upstream trigger `2001157` added ten even-numbered IDs from `14400090` to `14400108`. No definitions were found in the mod tree or locally extracted configuration files. Each shares a suffix with a defined special building, resembling the factory-to-module numbering pattern; the solar arrays instead reference shared module IDs.
+- **Change made** - removed the ten references from this unlock action, following the decision to treat them as likely copy-paste leftovers. The corresponding buildings and their actual module lists were left unchanged.
+- **Status** - configuration cleaned and statically checked; absence from every game archive, original intent and runtime behavior remain unverified.
 
 ### Duplicate Security Department blocking elements
 
