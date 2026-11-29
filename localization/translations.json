@@ -1,0 +1,50 @@
+{
+  "french": {
+    "140001670": "Combustible fossile", "140001672": "Zone humide", "140001674": "Grand cru", "140001676": "Eaux profondes", "140001678": "Intelligence artificielle", "140001680": "Haute tension", "140001682": "Technicien", "140001684": "Changement climatique", "140001686": "Circuits optimisés", "140001688": "Bas salaires", "140001690": "Surcadence", "140001692": "Champ gravitationnel", "140001694": "Cadre de vie agréable", "140001696": "Terres préservées", "140001698": "Fortes chutes de neige",
+    "117360": "Anno 2205 Revolutions 1.9",
+    "117640": "Mod Revolutions original par Annothek. Traduction anglaise par Geniuswas. Version 1.9 maintenue par Tathagat Banerjee.",
+    "117907": "Niveau actuel : [CORPORATION_LEVEL]",
+    "14100080": "Fabrique d'aliments sains", "14100082": "Usine de nutrition spatiale", "14100084": "Usine de protections thermiques", "14100088": "Usine d'aliments bio",
+    "14400080": "Presse culinaire", "14400082": "Chambre à vide", "14400084": "Découpeuse thermique", "14400088": "Autocuiseur",
+    "14100090": "Entrepôt central", "14100100": "Arrêt de bus", "14100102": "Panneau publicitaire", "14100104": "Lampadaire", "14100106": "Ascenseur", "14100110": "Fortification", "14100112": "Fortification armée", "14100114": "Emplacement de canon", "14100116": "Grande tourelle", "14100118": "Petite tourelle",
+    "2001002": "Riz", "14000945": "Bourse tempérée", "14999992": "Bourse arctique", "14999994": "Bourse de la toundra", "14999996": "Bourse lunaire",
+    "12013022": "+56 kits de module orbital<br />+140 kits de liaison orbitale", "12013024": "+3 au rayon du bouclier orbital", "14500120": "Atelier orbital décoratif. Ne produit pas d'expertise.",
+    "20008000": "Décorations", "20008038": "Fontaine"
+  },
+  "spanish": {
+    "140001670": "Combustible fósil", "140001672": "Humedal", "140001674": "Gran cosecha", "140001676": "Aguas profundas", "140001678": "Inteligencia artificial", "140001680": "Alta tensión", "140001682": "Técnico", "140001684": "Cambio climático", "140001686": "Circuitos optimizados", "140001688": "Salarios bajos", "140001690": "Sobrefrecuencia", "140001692": "Campo gravitatorio", "140001694": "Buena vida", "140001696": "Tierras vírgenes", "140001698": "Fuertes nevadas",
+    "117360": "Anno 2205 Revolutions 1.9",
+    "117640": "Mod Revolutions original de Annothek. Traducción al inglés de Geniuswas. Versión 1.9 mantenida por Tathagat Banerjee.",
+    "117907": "Nivel actual: [CORPORATION_LEVEL]",
+    "14100080": "Fábrica de alimentos saludables", "14100082": "Fábrica de nutrición espacial", "14100084": "Fábrica de cubiertas térmicas", "14100088": "Fábrica de alimentos ecológicos",
+    "14400080": "Prensa culinaria", "14400082": "Cámara de vacío", "14400084": "Cortadora térmica", "14400088": "Olla a presión",
+    "14100090": "Almacén central", "14100100": "Parada de autobús", "14100102": "Valla publicitaria", "14100104": "Farola", "14100106": "Ascensor", "14100110": "Fortificación", "14100112": "Fortificación armada", "14100114": "Emplazamiento de cañón", "14100116": "Torreta grande", "14100118": "Torreta pequeña",
+    "2001002": "Arroz", "14000945": "Bolsa de la zona templada", "14999992": "Bolsa del Ártico", "14999994": "Bolsa de la tundra", "14999996": "Bolsa lunar",
+    "12013022": "+56 kits de módulo orbital<br />+140 kits de enlace orbital", "12013024": "+3 al radio del escudo orbital", "14500120": "Taller orbital decorativo. No produce conocimientos especializados.",
+    "20008000": "Decoraciones", "20008038": "Fuente"
+  },
+  "polish": {
+    "140001670": "Paliwo kopalne", "140001672": "Mokradła", "140001674": "Wyborny rocznik", "140001676": "Głęboka woda", "140001678": "Sztuczna inteligencja", "140001680": "Wysokie napięcie", "140001682": "Technik", "140001684": "Zmiana klimatu", "140001686": "Zoptymalizowane układy", "140001688": "Niskie płace", "140001690": "Podkręcanie", "140001692": "Pole grawitacyjne", "140001694": "Dobre życie", "140001696": "Dziewicza ziemia", "140001698": "Obfite opady śniegu",
+    "117360": "Anno 2205 Revolutions 1.9",
+    "117640": "Oryginalny mod Revolutions: Annothek. Tłumaczenie angielskie: Geniuswas. Wersję 1.9 utrzymuje Tathagat Banerjee.",
+    "117907": "Obecny poziom: [CORPORATION_LEVEL]",
+    "14100080": "Fabryka zdrowej żywności", "14100082": "Fabryka żywności kosmicznej", "14100084": "Fabryka osłon termicznych", "14100088": "Fabryka żywności ekologicznej",
+    "14400080": "Prasa kulinarna", "14400082": "Komora próżniowa", "14400084": "Przecinarka termiczna", "14400088": "Szybkowar",
+    "14100090": "Magazyn centralny", "14100100": "Przystanek autobusowy", "14100102": "Billboard", "14100104": "Latarnia uliczna", "14100106": "Winda", "14100110": "Fortyfikacja", "14100112": "Fortyfikacja z działem", "14100114": "Stanowisko działa", "14100116": "Duża wieżyczka", "14100118": "Mała wieżyczka",
+    "2001002": "Ryż", "14000945": "Giełda strefy umiarkowanej", "14999992": "Giełda arktyczna", "14999994": "Giełda tundry", "14999996": "Giełda księżycowa",
+    "12013022": "+56 zestawów modułów orbitalnych<br />+140 zestawów połączeń orbitalnych", "12013024": "+3 do promienia tarczy orbitalnej", "14500120": "Dekoracyjny warsztat orbitalny. Nie wytwarza wiedzy specjalistycznej.",
+    "20008000": "Dekoracje", "20008038": "Fontanna"
+  },
+  "russian": {
+    "140001670": "Ископаемое топливо", "140001672": "Водно-болотные угодья", "140001674": "Отличный урожай", "140001676": "Глубокая вода", "140001678": "Искусственный интеллект", "140001680": "Высокое напряжение", "140001682": "Техник", "140001684": "Изменение климата", "140001686": "Оптимизированные схемы", "140001688": "Низкая оплата труда", "140001690": "Разгон", "140001692": "Гравитационное поле", "140001694": "Хорошая жизнь", "140001696": "Нетронутая земля", "140001698": "Сильный снегопад",
+    "117360": "Anno 2205 Revolutions 1.9",
+    "117640": "Автор оригинального мода Revolutions — Annothek. Английский перевод — Geniuswas. Версию 1.9 поддерживает Tathagat Banerjee.",
+    "117907": "Текущий уровень: [CORPORATION_LEVEL]",
+    "14100080": "Фабрика здорового питания", "14100082": "Фабрика космического питания", "14100084": "Фабрика термооболочек", "14100088": "Фабрика органических продуктов",
+    "14400080": "Кулинарный пресс", "14400082": "Вакуумная камера", "14400084": "Терморезак", "14400088": "Скороварка",
+    "14100090": "Центральный склад", "14100100": "Автобусная остановка", "14100102": "Рекламный щит", "14100104": "Уличный фонарь", "14100106": "Лифт", "14100110": "Укрепление", "14100112": "Орудийное укрепление", "14100114": "Орудийная позиция", "14100116": "Большая орудийная башня", "14100118": "Малая орудийная башня",
+    "2001002": "Рис", "14000945": "Биржа умеренной зоны", "14999992": "Арктическая биржа", "14999994": "Биржа тундры", "14999996": "Лунная биржа",
+    "12013022": "+56 комплектов орбитальных модулей<br />+140 комплектов орбитальных связей", "12013024": "+3 к радиусу орбитального щита", "14500120": "Декоративная орбитальная мастерская. Не производит опыт.",
+    "20008000": "Украшения", "20008038": "Фонтан"
+  }
+}

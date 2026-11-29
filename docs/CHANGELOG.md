@@ -2,6 +2,12 @@
 
 ## 2026-11-29
 
+- Archived the review, refreshed project documentation and startup credits, built a local 1.9 package and added generated localization with English fallbacks. See [details](changelog/2026.11.29/2026.11.29.73.md).
+
+- Renamed mod-owned XML folders and files to consistent English names, updated includes and added an XML and reference checker.
+
+- Added a current outstanding-work list separate from the historical fix review.
+
 - Disabled the workshop-kit requirement for all five functional Orbit workshops and checked the research dependency graph.
 - Marked old upstream gameplay reports as historical and unverified on the changed fork.
 

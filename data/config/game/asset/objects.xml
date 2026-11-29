@@ -45,7 +45,7 @@
     </Group>
 	<Group>
       <Name>mod</Name>
-      <FileName>data/config/mod/verteiler.xml</FileName>
+      <FileName>data/config/mod/registry.xml</FileName>
     </Group>
     <Group>
       <Name>DynamicVariation</Name>

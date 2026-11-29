@@ -33,11 +33,11 @@
 
     <Text>
       <GUID>117360</GUID>
-      <Text>Anno 2205 Revolution Mod v1.8 [English Translated]</Text>
+      <Text>Anno 2205 Revolutions 1.9</Text>
     </Text>
     <Text>
       <GUID>117640</GUID>
-      <Text>Anno 2205 Revolution Mod by Annothek. All rights reserved to original creator of mod and Ubisoft/Blue Byte. English translation by Geniuswas. English version 1.0</Text>
+      <Text>Original Revolutions mod by Annothek. English translation by Geniuswas. Version 1.9 fork maintained by Tathagat Banerjee.</Text>
     </Text>
     <Text>
       <GUID>117907</GUID>
@@ -61,7 +61,7 @@
     </Text>	
 	    <Text>
       <GUID>140001678</GUID>
-      <Text>Artifical Intelligence</Text>
+      <Text>Artificial Intelligence</Text>
     </Text>	
 	    <Text>
       <GUID>140001680</GUID>
@@ -525,7 +525,7 @@
     </Text>	
     <Text>
       <GUID>20008023</GUID>
-      <Text>Build your own spaceport, with no affect on the game, purely for aesthetics.</Text>
+      <Text>Build your own spaceport. It has no effect on the game and is purely decorative.</Text>
     </Text>
     <Text>
       <GUID>20008024</GUID>
@@ -533,7 +533,7 @@
     </Text>	
     <Text>
       <GUID>20008025</GUID>
-      <Text>A cheap replica with no affect on the game, purely for aesthetics.</Text>
+      <Text>A replica with no effect on the game, purely decorative.</Text>
     </Text>	
     <Text>
       <GUID>20008026</GUID>

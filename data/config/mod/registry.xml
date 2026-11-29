@@ -1,0 +1,77 @@
+<Group>
+  <ToolOneVersion>8</ToolOneVersion>
+  <Groups>
+    <Group>Annothek
+      <Name>Arctic Stock Market</Name>
+      <FileName>data/config/mod/arctic/stock-market/stock-market.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Lunar Stock Market</Name>
+      <FileName>data/config/mod/moon/stock-market/stock-market.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Tundra Stock Market</Name>
+      <FileName>data/config/mod/tundra/stock-market/stock-market.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Production Factories</Name>
+      <FileName>data/config/mod/earth/production/factories.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Solar Arrays</Name>
+      <FileName>data/config/mod/special/solar-arrays/solar-arrays.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Central Warehouse</Name>
+      <FileName>data/config/mod/special/central-warehouse/central-warehouse.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Ornaments</Name>
+      <FileName>data/config/mod/special/ornaments/ornaments.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Bus Stop</Name>
+      <FileName>data/config/mod/special/bus-stop/bus-stop.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Street Lamp</Name>
+      <FileName>data/config/mod/special/street-lamp/street-lamp.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Billboard</Name>
+      <FileName>data/config/mod/special/billboard/billboard.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Elevator</Name>
+      <FileName>data/config/mod/special/elevator/elevator.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Trials Fusion Arcade</Name>
+      <FileName>data/config/mod/special/trials/trials.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Fortification</Name>
+      <FileName>data/config/mod/special/fortification/fortification.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Gun Fortification</Name>
+      <FileName>data/config/mod/special/gun-fortification/gun-fortification.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Small Gun Turret</Name>
+      <FileName>data/config/mod/special/small-gun-turret/small-gun-turret.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Large Gun Turret</Name>
+      <FileName>data/config/mod/special/large-gun-turret/large-gun-turret.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Gun Emplacement</Name>
+      <FileName>data/config/mod/special/gun-emplacement/gun-emplacement.xml</FileName>
+    </Group>
+    <Group>Annothek
+      <Name>Orbit Ornaments</Name>
+      <FileName>data/config/mod/orbit/ornaments.xml</FileName>
+    </Group>
+  </Groups>
+</Group>

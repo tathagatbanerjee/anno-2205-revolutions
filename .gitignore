@@ -1,1 +1,6 @@
 /.secrets/
+/dist/
+/data/config/gui/texts_french.xml
+/data/config/gui/texts_spanish.xml
+/data/config/gui/texts_polish.xml
+/data/config/gui/texts_russian.xml
