@@ -6,28 +6,28 @@ This list tracks issues found in the English Revolutions files and reported by p
 
 ### Placeholder benefit labels in English text
 
-- **Evidence** — English text IDs `14002320`, `14002310`, `14002300`, `14002290` and `14002240` contain labels such as `test 8 Benefits`. The extracted baseline labels these entries `Agriculture Benefits`.
-- **References** — the industry's `OwnSharesEffects/Hard/EffectByShareNumber` list refers to `14002310` for Heavy, `14002300` for Biotech, `14002240` for Agriculture, `14002320` for HiTech and `14002290` for Energy.
-- **Next investigation** — confirm the appropriate player-facing industry names and whether these entries are displayed before replacing the placeholders.
-- **Status** — placeholder text confirmed in files; intended labels unresolved.
+- **Evidence** - English text IDs `14002320`, `14002310`, `14002300`, `14002290` and `14002240` originally contained test labels. Each is referenced by a hard-difficulty share-effect list for a specific industry, and other English benefit entries provide matching industry names.
+- **Change made** - replaced the five placeholders with Electronics, Heavy Industry, Biotech, Energy and Agriculture Benefits, respectively.
+- **Status** - configuration text corrected; display in game remains unverified.
 
 ### Duplicate English localization IDs
 
-- **Evidence** — English text IDs `117907`, `121309` and `14000945` each occur twice with different text. For example, `14000945` appears as both `Temperate Stock Market` and `Trading Floor`.
-- **Next investigation** — establish which entry the game uses and where each ID is referenced before choosing a single value or assigning a new ID.
-- **Status** — duplicate entries confirmed in files; runtime impact unknown.
+- **Evidence** - IDs `117907` and `121309` still each have two different English entries. Their wording differs, particularly Manpower Cost versus Employee Administration; the local mod tree has no other direct numeric references to these two IDs.
+- **Change made** - resolved duplicate `14000945` by retaining the mod's Temperate Stock Market name and removing the older Trading Floor entry. That ID belongs to the Temperate stock-market building and is used in its unlock and population-menu references. Its embedded fallback text remains Trading Floor; runtime localization precedence is not verified.
+- **Next investigation** - trace the remaining two IDs through UI resources or engine lookups before selecting a value, and check the displayed stock-market name.
+- **Status** - two duplicate English IDs remain; runtime impact unknown.
 
 ### Orbit ornament description implies expertise production
 
-- **Evidence** - the five workshop-shaped ornament definitions set Knowledge output to zero but reference English building-description ID `12000170`, which says the building provides Expertise and enables technologies.
-- **Next investigation** - trace every use of the shared description ID and establish game behavior before assigning ornaments a separate description. Editing the shared text could affect functional workshops.
-- **Status** - description and output fields conflict; runtime display and behavior remain unverified.
+- **Evidence** - the five workshop-shaped ornament definitions specify zero Knowledge output but originally referenced building-description ID `12000170`, which says the building provides Expertise and enables technologies. The same ID is referenced by all five functional workshops.
+- **Change made** - assigned the ornaments separate description ID `14500120`, with English and German text describing them as decorative and saying they do not produce Expertise. The five functional workshops retain their original description.
+- **Status** - file-level text corrected; runtime display and behavior remain unverified. Other language localization for the new ID has not been added.
 
 ### Orbit research descriptions show base-game values
 
-- **Evidence** — English description IDs `12013022` and `12013024` show +4 module kits, +10 links and +1 shield radius. Changed effect records use larger values, and the German localization says +56 kits, +140 links and +3 radius.
-- **Next investigation** — map each technology to its actual grants, establish fixed-point units and check all affected description IDs before changing the English text.
-- **Status** — discrepancy confirmed in files; no fix applied.
+- **Evidence** - English description IDs `12013022` and `12013024` originally showed +4 module kits, +10 links and +1 shield radius. The mod's effect records use larger values, and the German text says +56 kits, +140 links and +3 radius.
+- **Change made** - aligned the English descriptions with the German mod text and changed effect fields: +56 module kits, +140 link kits and +3 shield radius.
+- **Status** - text corrected; displayed values, raw rounding and in-game behavior remain unverified.
 
 ### Space Nutrition Factory descriptions disagree with its inputs
 
@@ -55,11 +55,17 @@ This list tracks issues found in the English Revolutions files and reported by p
 - **Next investigation** — determine intended behavior from the original mod's data and engine semantics before changing the description or values.
 - **Status** — discrepancy confirmed in files; intended fix unresolved.
 
-### Mineral Drops description and target differ
+### Fine Vintage description and target differed
 
-- **Evidence** — English text mentions wind yields, while target `1000214` resolves to Vineyard in the mod's English building definition.
-- **Next investigation** — check localization overrides and whether the referenced target was intended to be a wind-power building.
-- **Status** — discrepancy observed in files; intended fix unresolved.
+- **Evidence** - the original English text called this effect Mineral Drops and mentioned wind yields. Its target `1000214` is Vineyard, and the German text describes higher vineyard yields and increased energy for food production.
+- **Change made** - renamed the English effect Fine Vintage and updated its description to refer to Vineyards and Food Design Workshops, matching the configured targets and German text.
+- **Status** - English text corrected at file level; the displayed text and effect remain unverified in game.
+
+### Overclocker description used an imprecise name and typo
+
+- **Evidence** - the original English description referred to supercomputer production with a spelling error. The configured target is the Hardware Fabrication Plant, which produces Quantum Computers; the German description refers to that building.
+- **Change made** - updated the English description to name Hardware Fabrication Plants and correct the spelling.
+- **Status** - text corrected against the configured target; game display remains unverified.
 
 ### Wetland uses a goods ID as its effect target
 
@@ -95,7 +101,7 @@ This list tracks issues found in the English Revolutions files and reported by p
 
 ### Rice removed from the Temperate settlement unlock action
 
-- **Evidence** - the mod removes Rice good `2001002` from the `UnlockAssets` list of settlement trigger `2002351`. The good has an empty `Locked` block. No other reference to its ID was found in the mod's `balancing_unlock_trigger.xml`.
+- **Evidence** - the mod removes Rice good `2001002` from the `UnlockAssets` list of settlement trigger `2002351`. The good has an empty `Locked` block. The selected game `Goods` template also has an empty `Locked` block, so neither specifies `DefaultLockedState`. No other reference to its ID was found in the mod's `balancing_unlock_trigger.xml`.
 - **Next investigation** - trace inherited defaults and other game or mod unlock paths to determine whether Rice is still available as intended. Do not assume the removed action is necessary without that context.
 - **Status** - file difference confirmed; in-game impact unknown.
 
@@ -135,7 +141,8 @@ This list tracks issues found in the English Revolutions files and reported by p
 ### Mod buildings missing in an existing save
 
 - **Evidence** — a player reports buildings missing from an older save's build menu while available in a new save. [Upstream issue](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English/issues/11)
-- **Next investigation** — establish save and version history, mod load state and unlock conditions.
+- **Configuration lead** - several population levels replace their `BuildingsBottom` lists with ornament or fortification categories. The relationship to the reported issue is unproven.
+- **Next investigation** - trace those lists and unlocks, and establish save and version history and mod load state.
 - **Status** — externally reported; cause and fix unknown.
 
 ## Possible enhancement

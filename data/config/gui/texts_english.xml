@@ -57,7 +57,7 @@
     </Text>	
 	    <Text>
       <GUID>140001674</GUID>
-      <Text>Mineral Drops</Text>
+      <Text>Fine Vintage</Text>
     </Text>	
 	    <Text>
       <GUID>140001676</GUID>
@@ -117,7 +117,7 @@
     </Text>
 	    <Text>
       <GUID>140001969</GUID>
-      <Text>Wind yields are increased, but food design requires more energy.</Text>
+      <Text>Vineyard yields are increased, but Food Design Workshops require more energy.</Text>
     </Text>
 	    <Text>
       <GUID>140001971</GUID>
@@ -149,7 +149,7 @@
     </Text>
 	    <Text>
       <GUID>140001985</GUID>
-      <Text>Supercomputer production is inreased, but all production facilities require more manpower.</Text>
+      <Text>Hardware Fabrication Plants have increased output, but all production facilities require more workforce.</Text>
     </Text>
 	    <Text>
       <GUID>140001987</GUID>
@@ -62544,10 +62544,6 @@
       <Text>Public Buildings</Text>
     </Text>
     <Text>
-      <GUID>14000945</GUID>
-      <Text>Trading Floor</Text>
-    </Text>
-    <Text>
       <GUID>14000936</GUID>
       <Text>Trials Fusion Arcade</Text>
     </Text>
@@ -64969,7 +64965,7 @@
     </Text>
     <Text>
       <GUID>14002320</GUID>
-      <Text>test 8 Benefits</Text>
+      <Text>Electronics Benefits</Text>
     </Text>
     <Text>
       <GUID>14002321</GUID>
@@ -65089,7 +65085,7 @@
     </Text>
     <Text>
       <GUID>14002310</GUID>
-      <Text>test 10 Benefits</Text>
+      <Text>Heavy Industry Benefits</Text>
     </Text>
     <Text>
       <GUID>14002311</GUID>
@@ -65209,7 +65205,7 @@
     </Text>
     <Text>
       <GUID>14002300</GUID>
-      <Text>Test 2 Benefits</Text>
+      <Text>Biotech Benefits</Text>
     </Text>
     <Text>
       <GUID>14002301</GUID>
@@ -65329,7 +65325,7 @@
     </Text>
     <Text>
       <GUID>14002290</GUID>
-      <Text>Test 4 Benefits</Text>
+      <Text>Energy Benefits</Text>
     </Text>
     <Text>
       <GUID>14002291</GUID>
@@ -65449,7 +65445,7 @@
     </Text>
     <Text>
       <GUID>14002240</GUID>
-      <Text>test 7 Benefits</Text>
+      <Text>Agriculture Benefits</Text>
     </Text>
     <Text>
       <GUID>14002241</GUID>
@@ -66093,7 +66089,7 @@
     </Text>
     <Text>
       <GUID>12013022</GUID>
-      <Text>+4 Orbital Module Kits&lt;br /&gt;+10 Orbital Links Kits</Text>
+      <Text>+56 Orbital Module Kits&lt;br /&gt;+140 Orbital Link Kits</Text>
     </Text>
     <Text>
       <GUID>12013023</GUID>
@@ -66101,7 +66097,7 @@
     </Text>
     <Text>
       <GUID>12013024</GUID>
-      <Text>+1 Orbital Shield Radius</Text>
+      <Text>+3 Orbital Shield Radius</Text>
     </Text>
     <Text>
       <GUID>12013025</GUID>
@@ -70095,5 +70091,9 @@
       <GUID>13001035</GUID>
       <Text>Any Solar Flare Counter Measure Quest</Text>
     </Text>
-  </Texts>
+    <Text>
+    <GUID>14500120</GUID>
+    <Text>Decorative orbital workshop. Does not produce Expertise.</Text>
+  </Text>
+</Texts>
 </TextExport>

@@ -70088,5 +70088,9 @@
       <GUID>13001035</GUID>
       <Text>Any Solar Flare Counter Measure Quest</Text>
     </Text>
-  </Texts>
+    <Text>
+    <GUID>14500120</GUID>
+    <Text>Dekorative Orbitalwerkstatt. Erzeugt keine Expertise.</Text>
+  </Text>
+</Texts>
 </TextExport>

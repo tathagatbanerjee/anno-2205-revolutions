@@ -221,11 +221,11 @@ The `Uplay Resource Package` definition increases each of its four raw resource 
 - The five functional workshops add Sustenance Packs as an **optional input**, alongside their existing optional goods. Their astronaut input and base Knowledge output are unchanged in the compared factory definitions. The existing optional goods' output modifier values decrease from `409600` to `327680`, while Sustenance Packs use `167936`. The displayed percentages still need verification.
 - In the Agriculture Chambers, the optional Antibiotics input amount changes from raw `682663` to `204798`, and Moon Crops from `3413331` to `682660`. In the Energy Cluster, optional Helium-3 changes from `409600` to `204798`. The compared Biotech Complex, Electronics Cleanroom and Heavy Industry Hall keep their existing optional input amounts. Each workshop adds Sustenance Packs at raw amount `273063`. These raw amounts are not yet converted to displayed rates.
 - Ten research effects change `IncreaseOrbitBuildRadius` from `1` to `3`. Several permanent research effects increase two gifted-resource amounts. The mod's German localization describes the kit reward as 56 orbital module kits and 140 connectors, compared with 4 and 10 in the extracted baseline. The technology requirements and full set of rewards need further mapping.
-- The English research descriptions still say **+4 Orbital Module Kits, +10 Orbital Links Kits** and **+1 Orbital Shield Radius** for the affected description IDs. Those descriptions conflict with the changed effect fields and German translation, which says +56 kits, +140 links and +3 radius. The displayed wording and engine interpretation have not been tested in game.
+- The original English research descriptions said **+4 Orbital Module Kits, +10 Orbital Link Kits** and **+1 Orbital Shield Radius**, conflicting with the changed effect fields and German text. The fork now says +56 kits, +140 links and +3 radius, matching the German text. The displayed wording and engine interpretation have not been tested in game.
 - Functional workshop definitions retain build-permission requirements. The five separate workshop-shaped ornament definitions each specify an astronaut input of raw `40960` and a Knowledge output of `0`. Their cost definitions omit `RequiresBuildPermission`, which is present and set to `1` on the corresponding functional workshops. The game may apply defaults or other rules, so in-game effects are not established by these fields alone.
 - The Orbit population-group asset gains an explicit ornamental-building list containing twelve entries, including the five workshop ornaments. The selected baseline asset has no explicit list, so inherited defaults remain a question. Each functional laboratory unlock action also unlocks its corresponding ornament, and the Orbit module unhide action includes all five. These actions are in `data/dlc02/config/game/asset/balancing.xml`.
 
-The ornament definitions each specify raw Credits `25000` and 25 units of a rare item: Graphene for Agriculture, Petrochemicals for Biotech and Electronics, and Magnetite for Energy and Heavy Industry. The Agriculture ornament specifies Temperate astronauts, Biotech and Electronics specify Arctic astronauts, and Energy and Heavy Industry specify Moon astronauts. Their shared building-description reference says astronauts provide Expertise and enable technologies, even though these ornament definitions specify zero Knowledge output. The actual in-game description and operation remain unverified.
+The ornament definitions each specify raw Credits `25000` and 25 units of a rare item: Graphene for Agriculture, Petrochemicals for Biotech and Electronics, and Magnetite for Energy and Heavy Industry. The Agriculture ornament specifies Temperate astronauts, Biotech and Electronics specify Arctic astronauts, and Energy and Heavy Industry specify Moon astronauts. The ornaments originally shared a description with the functional workshops saying they provide Expertise and enable technologies, even though the ornament definitions specify zero Knowledge output. The fork assigns the ornaments a separate English and German description; the functional workshops keep the original. The actual in-game description and operation remain unverified.
 
 Orbit sources include `data/dlc02/config/game/asset/objects.xml`, `science.xml` and `data/config/mod/orbit/ornamente.xml`.
 
@@ -356,7 +356,7 @@ The mod's English text gives the following names and descriptions to the paired 
 | --- | --- | --- |
 | Fossil Fuel | Tundra | Higher oil yields with greater logistics demand |
 | Wetland | Temperate | Health food requires less input, vitamin production is impaired |
-| Mineral Drops | Temperate | Higher wind yields, food design uses more energy |
+| Fine Vintage | Temperate | Higher vineyard yields, Food Design Workshops use more energy |
 | Deep Water | Arctic | Higher deuterium and methane yields, impaired coral and fishing production |
 | Artifical Intelligence | Moon | Higher cybernetics output, more logistics for production facilities |
 | High Voltage | Moon | Higher fusion power cell production, higher Energy facility maintenance |
@@ -364,7 +364,7 @@ The mod's English text gives the following names and descriptions to the paired 
 | Climate Change | All four regions | Farming needs less logistics, Heavy Industry costs more to maintain |
 | Optimised Circuits | All four regions | Energy facilities use more input, Electronics facilities use less energy |
 | Cheap Wages | All four regions | Lower Biotech credit demand, impaired Heavy Industry production |
-| Overclocker | Arctic | Higher supercomputer production, more manpower for production facilities |
+| Overclocker | Arctic | Higher Hardware Fabrication Plant output, more workforce for production facilities |
 | Gravitational Field | Moon | Higher gravity compensator production, more manpower for production facilities |
 | Fine Living | Temperate | Lower public-building maintenance, impaired production |
 | Pristine Land | Tundra | Higher moss and drilling yields, more manpower for production facilities |
@@ -378,7 +378,7 @@ The following pairs have been traced to named building or industry references. T
 | --- | --- | --- |
 | Fossil Fuel | +30% output productivity for Drilling Rigs | +1 logistics usage for manufacturing facilities |
 | Wetland | +30% output productivity, target reference `2001254` (Fine Food) | -15% output productivity for Vitamin Condensers |
-| Mineral Drops | +30% output productivity for Vineyards | +15% energy maintenance for Food Design Workshops |
+| Fine Vintage | +30% output productivity for Vineyards | +15% energy maintenance for Food Design Workshops |
 | Deep Water | +30% output productivity for Deuterium Strainers and Methane Extractors | -15% output productivity for Coral Farms and Fishing Harbors |
 | Artifical Intelligence | +30% output productivity for Cybernetics Factories | +1 logistics usage for manufacturing facilities |
 | High Voltage | +30% output productivity for Fusion Preparation Plants | +15% credit maintenance for Energy industry facilities |
@@ -396,13 +396,13 @@ Among these 34 records, 11 positive entries specify raw `OptionalBoost/OutputFac
 
 Sources are `data/fcp02b/config/game/asset/sector_effects.xml` and the English names in `data/config/game/asset/objects/buildings.xml` and `data/config/gui/texts_english.xml`.
 
-The Mineral Drops description says wind yields increase, while its referenced object `1000214` is named Vineyard in the English building definition. The fork also removes a stray `>` from this effect's metadata; this does not change its configured target or values. Wetland's main target is a good rather than an identified building. Heavy Snowfall's main effect has a 15% productivity field but an `OptionalBoost/OutputFactor` of `122880`, the same raw value used by the 30% effects. These cases need engine interpretation before treating the displayed descriptions or all numeric fields as equivalent.
+The original English Mineral Drops description mentioned wind yields, while its referenced object `1000214` is Vineyard and the German text describes vineyards. The fork renames the effect Fine Vintage and corrects its English description; it also removes a stray `>` from the effect's metadata. These text and metadata edits do not change its configured target or values. Wetland's main target is a good rather than an identified building. Heavy Snowfall's main effect has a 15% productivity field but an `OptionalBoost/OutputFactor` of `122880`, the same raw value used by the 30% effects. These cases need engine interpretation before treating the displayed descriptions or all numeric fields as equivalent.
 
 ## Comparison limitations
 
 The [asset inventory](asset-inventory.md) lists 364 detected asset records across 45 files, with their changed field paths and baseline archives. The local structured output is `C:\Users\tatha\code\games\expts\anno-2205-analysis\structured-comparison.json`. The revised experimental script keeps nested asset blocks and list items together. It successfully parsed all asset blocks it identified in the compared files, but it does not automatically interpret changes outside those blocks or determine whether an asset moved between files. It compares whole lists rather than pairing every list item by identity. Localization requires a separate comparison, and archive precedence, defaults and units remain to be verified.
 
-An initial English text comparison against the extracted `data18.rda` copy found 147 IDs with different entry lists, including 130 IDs absent from that baseline file. Three IDs appear twice with different English text, and five entries contain placeholder benefit labels. The five placeholder IDs are referenced by hard-difficulty share-effect lists for the five industries. See the [fix list](fix-list.md). A targeted extraction found no `texts_english.xml` in the installed `English(US)0.rda` through `English(US)9.rda` archives. File-index precedence has not yet been independently checked, so these counts remain preliminary.
+An initial English text comparison against the extracted `data18.rda` copy found 147 IDs with different entry lists, including 130 IDs absent from that baseline file. In that original snapshot, three IDs appeared twice with different English text and five entries contained placeholder benefit labels. The fork now resolves the Temperate stock-market duplicate and replaces the five placeholders with industry-specific names. Two conflicting English IDs remain. The comparison counts predate those corrections. See the [fix list](fix-list.md). A targeted extraction found no `texts_english.xml` in the installed `English(US)0.rda` through `English(US)9.rda` archives. File-index precedence has not yet been independently checked, so these counts remain preliminary.
 
 The English localization also changes the startup text IDs `117360` and `117640` from the selected baseline's health-warning heading and body to the Revolutions heading and attribution shown at launch. This is a text replacement in the compared file. Whether the warning is shown elsewhere at runtime has not been checked.
 

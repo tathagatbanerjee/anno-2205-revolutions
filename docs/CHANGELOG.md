@@ -2,6 +2,16 @@
 
 ## 2026-11-29
 
+- Corrected the Overclocker English description to name its configured building target.
+
+- Corrected the Fine Vintage sector-effect name and description using its configured targets and German text.
+
+- Aligned English Orbit kit and shield descriptions with the German text and changed effect fields.
+
+- Gave Orbit workshop ornaments their own English and German description while preserving the functional workshops' shared text.
+
+- Replaced five placeholder industry benefit labels and resolved the duplicate Temperate stock-market English name.
+
 - Updated the README to reflect the initial asset-review coverage and outstanding checks.
 
 - Audited all fourteen ornament-group records and documented variation counts and raw costs.
