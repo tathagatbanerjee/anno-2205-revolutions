@@ -17,6 +17,12 @@ This list tracks issues found in the English Revolutions files and reported by p
 - **Next investigation** — establish which entry the game uses and where each ID is referenced before choosing a single value or assigning a new ID.
 - **Status** — duplicate entries confirmed in files; runtime impact unknown.
 
+### Orbit ornament description implies expertise production
+
+- **Evidence** - the five workshop-shaped ornament definitions set Knowledge output to zero but reference English building-description ID `12000170`, which says the building provides Expertise and enables technologies.
+- **Next investigation** - trace every use of the shared description ID and establish game behavior before assigning ornaments a separate description. Editing the shared text could affect functional workshops.
+- **Status** - description and output fields conflict; runtime display and behavior remain unverified.
+
 ### Orbit research descriptions show base-game values
 
 - **Evidence** — English description IDs `12013022` and `12013024` show +4 module kits, +10 links and +1 shield radius. Changed effect records use larger values, and the German localization says +56 kits, +140 links and +3 radius.
@@ -80,6 +86,30 @@ This list tracks issues found in the English Revolutions files and reported by p
 - **Evidence** - 25 Orbit permanent effects set resource `12000055` to raw `573444`. This is four units above `140 * 4096`; the German description says 140 connectors, and the same effects use `229376` for the other kit, equal to `56 * 4096`.
 - **Next investigation** - establish the resource scale, rounding and intended value before changing all 25 occurrences. The difference may have no visible effect.
 - **Status** - configuration discrepancy identified; a defect and its impact are not established.
+
+### Space Nutrition Factory optional input is unusually high
+
+- **Evidence** - factory `14100082` specifies Biocatalysts optional-input amount `1024000`. The other two new Biocatalysts factories and the selected base-game Aeroponic Farm and Space Galley each specify `68263`.
+- **Next investigation** - establish how the engine interprets optional input amounts and compare intended production balance before changing the value.
+- **Status** - discrepancy confirmed in files; it may be intentional and its impact is unverified.
+
+### Rice removed from the Temperate settlement unlock action
+
+- **Evidence** - the mod removes Rice good `2001002` from the `UnlockAssets` list of settlement trigger `2002351`. The good has an empty `Locked` block. No other reference to its ID was found in the mod's `balancing_unlock_trigger.xml`.
+- **Next investigation** - trace inherited defaults and other game or mod unlock paths to determine whether Rice is still available as intended. Do not assume the removed action is necessary without that context.
+- **Status** - file difference confirmed; in-game impact unknown.
+
+### Unresolved early Temperate unlock references
+
+- **Evidence** - trigger `2001157` adds ten even-numbered IDs from `14400090` to `14400108`. Their definitions were not found in the mod tree or in the locally extracted configuration files.
+- **Next investigation** - search additional game archive contents and mod history for the IDs, then determine whether they are valid, obsolete or unintended before changing the trigger.
+- **Status** - unresolved references; absence from the complete game data is not established.
+
+### Duplicate Security Department blocking elements
+
+- **Evidence** - the Temperate Security Department asset `1000181` contains two `Blocking` elements: one empty and one with ground-decal asset `1000911`. The selected baseline has only the empty element.
+- **Next investigation** - determine the loader and schema behavior for duplicate elements, and compare the placement and decal definition before merging or removing one. No connection to the reported solar-panel issue has been established.
+- **Status** - duplicate confirmed in files; placement impact unknown.
 
 ### Duplicate Superalloys upgrade cost on the Temperate tier 4 estate
 

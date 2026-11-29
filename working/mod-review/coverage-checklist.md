@@ -9,7 +9,7 @@ The comparison uses the highest-numbered matching extracted base-game archive, w
 
 **Provisional:** whole-file XML validation exposed malformed containers and two unmatched asset openings that the block scanner did not report. After XML cleanup, an independent parser count check matches the scanner for all 50 mod files and 31 selected baselines; the rerun reports the same 364 asset changes. This checks counts and recorded fields, not archive priority, omitted content or engine behavior. The audited count tracks review of captured differences, not validation of the files themselves. See [method validation](method-validation.md).
 
-**Checklist progress: 225 of 364 records audited.** This is a conservative recount, not a percentage of the complete mod analysis.
+**Checklist progress: 364 of 364 records audited.** This is a conservative recount, not a percentage of the complete mod analysis.
 
 ## Additional coverage outside this checklist
 
@@ -37,40 +37,40 @@ Baseline: `data17.rda`.
 
 Baseline: `data17.rda`.
 
-- [ ] `2001005` population group earth - changed.
-- [ ] `2001006` population group arctic - changed.
-- [ ] `2001007` population group moon - changed.
-- [ ] `2001008` population level earth 1 - changed.
-- [ ] `2001009` population level earth 2 - changed.
-- [ ] `2001010` population level earth 3 - changed.
-- [ ] `2001011` population level earth 4 - changed.
-- [ ] `2001017` population level arctic 1 - changed.
-- [ ] `2001018` population level arctic 2 - changed.
-- [ ] `2001015` population level moon 1 - changed.
-- [ ] `2001016` population level moon 2 - changed.
+- [x] `2001005` population group earth - changed.
+- [x] `2001006` population group arctic - changed.
+- [x] `2001007` population group moon - changed.
+- [x] `2001008` population level earth 1 - changed.
+- [x] `2001009` population level earth 2 - changed.
+- [x] `2001010` population level earth 3 - changed.
+- [x] `2001011` population level earth 4 - changed.
+- [x] `2001017` population level arctic 1 - changed.
+- [x] `2001018` population level arctic 2 - changed.
+- [x] `2001015` population level moon 1 - changed.
+- [x] `2001016` population level moon 2 - changed.
 
 ### data/config/game/asset/balancing_unlock_trigger.xml
 
 Baseline: `data16.rda`.
 
-- [ ] `2002351` unhide earth goods - changed.
-- [ ] `2001157` intermediate earth 1.0 - changed.
-- [ ] `2002308` intermediate earth 1.1 - changed.
-- [ ] `2001109` intermediate earth 1.4 - changed.
-- [ ] `2001106` intermediate earth 2.0 - changed.
-- [ ] `2001328` intermediate earth 2.4 - changed.
-- [ ] `2001081` intermediate earth 3.0 - changed.
-- [ ] `2001332` intermediate earth 3.3 - changed.
-- [ ] `2001082` intermediate earth 4.0 - changed.
-- [ ] `2001337` intermediate earth 4.3 - changed.
-- [ ] `2001357` intermediate arctic 1.0 - changed.
-- [ ] `2001343` intermediate arctic 1.4 - changed.
-- [ ] `2001358` intermediate arctic 2.0 - changed.
-- [ ] `2001361` intermediate arctic 2.5 - changed.
-- [ ] `2001362` intermediate moon 1.0 - changed.
-- [ ] `2001365` intermediate moon 1.4 - changed.
-- [ ] `2001114` intermediate moon 2.0 - changed.
-- [ ] `2001366` intermediate moon 2.1 - changed.
+- [x] `2002351` unhide earth goods - changed.
+- [x] `2001157` intermediate earth 1.0 - changed.
+- [x] `2002308` intermediate earth 1.1 - changed.
+- [x] `2001109` intermediate earth 1.4 - changed.
+- [x] `2001106` intermediate earth 2.0 - changed.
+- [x] `2001328` intermediate earth 2.4 - changed.
+- [x] `2001081` intermediate earth 3.0 - changed.
+- [x] `2001332` intermediate earth 3.3 - changed.
+- [x] `2001082` intermediate earth 4.0 - changed.
+- [x] `2001337` intermediate earth 4.3 - changed.
+- [x] `2001357` intermediate arctic 1.0 - changed.
+- [x] `2001343` intermediate arctic 1.4 - changed.
+- [x] `2001358` intermediate arctic 2.0 - changed.
+- [x] `2001361` intermediate arctic 2.5 - changed.
+- [x] `2001362` intermediate moon 1.0 - changed.
+- [x] `2001365` intermediate moon 1.4 - changed.
+- [x] `2001114` intermediate moon 2.0 - changed.
+- [x] `2001366` intermediate moon 2.1 - changed.
 
 ### data/config/game/asset/items.xml
 
@@ -82,30 +82,30 @@ Baseline: `data17.rda`.
 
 Baseline: `data17.rda`.
 
-- [ ] `1000005` residence tier01 earth - changed.
-- [ ] `1000152` residence tier02 earth - changed.
-- [ ] `1000153` residence tier03 earth - changed.
-- [ ] `1000151` residence tier01 earth estate - changed.
-- [ ] `1000192` residence tier02 earth estate - changed.
-- [ ] `1000193` residence tier03 earth estate - changed.
-- [ ] `1000194` residence tier04 earth estate - changed.
-- [ ] `1000181` public earth 02 - changed.
-- [ ] `1000169` production agriculture earth facility 01 - changed.
-- [ ] `1000364` production agriculture earth facility module 01 tier 01 - changed.
-- [ ] `1000123` logistic earth - changed.
-- [ ] `1003351` FireworksFountain - changed.
-- [ ] `1001297` monumental bridge earth 01 01 - changed.
-- [ ] `1001298` monumental bridge earth 01 02 - changed.
-- [ ] `1001299` monumental bridge earth 01 03 - changed.
-- [ ] `1001300` monumental bridge earth 01 04 - changed.
-- [ ] `1001301` monumental bridge earth 01 05 - changed.
-- [ ] `1001302` monumental bridge earth 01 06 - changed.
-- [ ] `1000247` residence tier01 arctic estate - changed.
-- [ ] `1000245` public arctic 01 - changed.
-- [ ] `1000267` logistic arctic - changed.
-- [ ] `1000190` production food moon facility 01 - changed.
-- [ ] `1000395` production energy moon facility module 02 tier 01 - changed.
-- [ ] `1000185` logistic moon - changed.
+- [x] `1000005` residence tier01 earth - changed.
+- [x] `1000152` residence tier02 earth - changed.
+- [x] `1000153` residence tier03 earth - changed.
+- [x] `1000151` residence tier01 earth estate - changed.
+- [x] `1000192` residence tier02 earth estate - changed.
+- [x] `1000193` residence tier03 earth estate - changed.
+- [x] `1000194` residence tier04 earth estate - changed.
+- [x] `1000181` public earth 02 - changed.
+- [x] `1000169` production agriculture earth facility 01 - changed.
+- [x] `1000364` production agriculture earth facility module 01 tier 01 - changed.
+- [x] `1000123` logistic earth - changed.
+- [x] `1003351` FireworksFountain - changed.
+- [x] `1001297` monumental bridge earth 01 01 - changed.
+- [x] `1001298` monumental bridge earth 01 02 - changed.
+- [x] `1001299` monumental bridge earth 01 03 - changed.
+- [x] `1001300` monumental bridge earth 01 04 - changed.
+- [x] `1001301` monumental bridge earth 01 05 - changed.
+- [x] `1001302` monumental bridge earth 01 06 - changed.
+- [x] `1000247` residence tier01 arctic estate - changed.
+- [x] `1000245` public arctic 01 - changed.
+- [x] `1000267` logistic arctic - changed.
+- [x] `1000190` production food moon facility 01 - changed.
+- [x] `1000395` production energy moon facility module 02 tier 01 - changed.
+- [x] `1000185` logistic moon - changed.
 
 ### data/config/game/asset/objects.xml
 
@@ -117,12 +117,12 @@ Baseline: `data10.rda`.
 
 Baseline: `data17.rda`.
 
-- [ ] `1001283` slot monumental bridge earth 01 01 - changed.
-- [ ] `1001285` slot monumental bridge earth 01 02 - changed.
-- [ ] `1001286` slot monumental bridge earth 01 03 - changed.
-- [ ] `1001287` slot monumental bridge earth 01 04 - changed.
-- [ ] `1001288` slot monumental bridge earth 01 05 - changed.
-- [ ] `1001289` slot monumental bridge earth 01 06 - changed.
+- [x] `1001283` slot monumental bridge earth 01 01 - changed.
+- [x] `1001285` slot monumental bridge earth 01 02 - changed.
+- [x] `1001286` slot monumental bridge earth 01 03 - changed.
+- [x] `1001287` slot monumental bridge earth 01 04 - changed.
+- [x] `1001288` slot monumental bridge earth 01 05 - changed.
+- [x] `1001289` slot monumental bridge earth 01 06 - changed.
 
 ### data/config/game/asset/profiles.xml
 
@@ -226,175 +226,175 @@ Baseline: `data13.rda`.
 
 Baseline: `no matching file`.
 
-- [ ] `14999992` stock market arctic - not-in-same-baseline-file.
+- [x] `14999992` stock market arctic - not-in-same-baseline-file.
 
 ### data/config/mod/earth/neueproduktion/produktion.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100080` Sushi Manufaktur - not-in-same-baseline-file.
-- [ ] `14100082` Spacefood Fabrik - not-in-same-baseline-file.
-- [ ] `14100084` Thermalhüllenfabrik - not-in-same-baseline-file.
-- [ ] `14100088` Biokost - not-in-same-baseline-file.
-- [ ] `14400080` Sushi Module - not-in-same-baseline-file.
-- [ ] `14400082` Modul Nahrungspack - not-in-same-baseline-file.
-- [ ] `14400084` Modul Thermalhüllen - not-in-same-baseline-file.
-- [ ] `14400088` Module Biokost Fabrik - not-in-same-baseline-file.
+- [x] `14100080` Sushi Manufaktur - not-in-same-baseline-file.
+- [x] `14100082` Spacefood Fabrik - not-in-same-baseline-file.
+- [x] `14100084` Thermalhüllenfabrik - not-in-same-baseline-file.
+- [x] `14100088` Biokost - not-in-same-baseline-file.
+- [x] `14400080` Sushi Module - not-in-same-baseline-file.
+- [x] `14400082` Modul Nahrungspack - not-in-same-baseline-file.
+- [x] `14400084` Modul Thermalhüllen - not-in-same-baseline-file.
+- [x] `14400088` Module Biokost Fabrik - not-in-same-baseline-file.
 
 ### data/config/mod/moon/boerse/boerse.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14999996` stock market arctic - not-in-same-baseline-file.
+- [x] `14999996` stock market arctic - not-in-same-baseline-file.
 
 ### data/config/mod/orbit/ornamente.xml
 
 Baseline: `no matching file`.
 
-- [ ] `20008028` orbit laboratory 01 - not-in-same-baseline-file.
-- [ ] `20008030` orbit laboratory 02 - not-in-same-baseline-file.
-- [ ] `20008032` orbit laboratory 03 - not-in-same-baseline-file.
-- [ ] `20008034` orbit laboratory 04 - not-in-same-baseline-file.
-- [ ] `20008036` orbit laboratory 05 - not-in-same-baseline-file.
+- [x] `20008028` orbit laboratory 01 - not-in-same-baseline-file.
+- [x] `20008030` orbit laboratory 02 - not-in-same-baseline-file.
+- [x] `20008032` orbit laboratory 03 - not-in-same-baseline-file.
+- [x] `20008034` orbit laboratory 04 - not-in-same-baseline-file.
+- [x] `20008036` orbit laboratory 05 - not-in-same-baseline-file.
 
 ### data/config/mod/special/boden_geschuetz/boden_geschuetz.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100114` public earth 01 - not-in-same-baseline-file.
+- [x] `14100114` public earth 01 - not-in-same-baseline-file.
 
 ### data/config/mod/special/bushaltestelle/bushaltestelle.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100100` Bushaltestelle - not-in-same-baseline-file.
+- [x] `14100100` Bushaltestelle - not-in-same-baseline-file.
 
 ### data/config/mod/special/grosses_geschuetz/grosses_geschuetz.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100116` public earth 01 - not-in-same-baseline-file.
+- [x] `14100116` public earth 01 - not-in-same-baseline-file.
 
 ### data/config/mod/special/kleines_geschuetz/kleines_geschuetz.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100118` public earth 01 - not-in-same-baseline-file.
+- [x] `14100118` public earth 01 - not-in-same-baseline-file.
 
 ### data/config/mod/special/laterne/laterne.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100104` public earth 01 - not-in-same-baseline-file.
+- [x] `14100104` public earth 01 - not-in-same-baseline-file.
 
 ### data/config/mod/special/lift/lift.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100106` logistic earth - not-in-same-baseline-file.
+- [x] `14100106` logistic earth - not-in-same-baseline-file.
 
 ### data/config/mod/special/mauer_1/mauer_1.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100110` public earth 01 - not-in-same-baseline-file.
+- [x] `14100110` public earth 01 - not-in-same-baseline-file.
 
 ### data/config/mod/special/mauer_2/mauer_2.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100112` public earth 01 - not-in-same-baseline-file.
+- [x] `14100112` public earth 01 - not-in-same-baseline-file.
 
 ### data/config/mod/special/solaranlage/solaranlage.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100092` Solaranlage Erde - not-in-same-baseline-file.
-- [ ] `14100094` Solaranlage Arktis - not-in-same-baseline-file.
-- [ ] `14100096` Solaranlage Mond - not-in-same-baseline-file.
-- [ ] `14100098` Solaranlage Tundra - not-in-same-baseline-file.
+- [x] `14100092` Solaranlage Erde - not-in-same-baseline-file.
+- [x] `14100094` Solaranlage Arktis - not-in-same-baseline-file.
+- [x] `14100096` Solaranlage Mond - not-in-same-baseline-file.
+- [x] `14100098` Solaranlage Tundra - not-in-same-baseline-file.
 
 ### data/config/mod/special/trails/trails.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100108` public earth 04 - not-in-same-baseline-file.
+- [x] `14100108` public earth 04 - not-in-same-baseline-file.
 
 ### data/config/mod/special/werbetafel/werbetafel.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100102` public earth 01 - not-in-same-baseline-file.
+- [x] `14100102` public earth 01 - not-in-same-baseline-file.
 
 ### data/config/mod/special/zentrallager/Zentrallager.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100090` Zentrallager - not-in-same-baseline-file.
+- [x] `14100090` Zentrallager - not-in-same-baseline-file.
 
 ### data/config/mod/special/zierelemente/zierelemente.xml
 
 Baseline: `no matching file`.
 
-- [ ] `20008000` Personen - not-in-same-baseline-file.
-- [ ] `20008002` Zierelemente - not-in-same-baseline-file.
-- [ ] `20008004` Zierelemente - not-in-same-baseline-file.
-- [ ] `20008006` lampen - not-in-same-baseline-file.
-- [ ] `20008008` zäune etc - not-in-same-baseline-file.
-- [ ] `20008010` Büsche Bäumer Gräser - not-in-same-baseline-file.
-- [ ] `20008012` wildlife - not-in-same-baseline-file.
-- [ ] `20008014` Werbetafeln - not-in-same-baseline-file.
-- [ ] `20008016` steine - not-in-same-baseline-file.
-- [ ] `20008018` minenzubehör - not-in-same-baseline-file.
-- [ ] `20008020` parkteile - not-in-same-baseline-file.
-- [ ] `20008024` HQ + Module - not-in-same-baseline-file.
-- [ ] `20008022` Zier Raumhäfen - not-in-same-baseline-file.
-- [ ] `20008026` Zier Militär - not-in-same-baseline-file.
+- [x] `20008000` Personen - not-in-same-baseline-file.
+- [x] `20008002` Zierelemente - not-in-same-baseline-file.
+- [x] `20008004` Zierelemente - not-in-same-baseline-file.
+- [x] `20008006` lampen - not-in-same-baseline-file.
+- [x] `20008008` zäune etc - not-in-same-baseline-file.
+- [x] `20008010` Büsche Bäumer Gräser - not-in-same-baseline-file.
+- [x] `20008012` wildlife - not-in-same-baseline-file.
+- [x] `20008014` Werbetafeln - not-in-same-baseline-file.
+- [x] `20008016` steine - not-in-same-baseline-file.
+- [x] `20008018` minenzubehör - not-in-same-baseline-file.
+- [x] `20008020` parkteile - not-in-same-baseline-file.
+- [x] `20008024` HQ + Module - not-in-same-baseline-file.
+- [x] `20008022` Zier Raumhäfen - not-in-same-baseline-file.
+- [x] `20008026` Zier Militär - not-in-same-baseline-file.
 
 ### data/config/mod/tundra/boerse/boerse.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14999994` stock market arctic - not-in-same-baseline-file.
+- [x] `14999994` stock market arctic - not-in-same-baseline-file.
 
 ### data/dlc01/config/game/asset/balancing.xml
 
 Baseline: `data17.rda`.
 
-- [ ] `7000000` population group tundra - changed.
-- [ ] `7000001` population level tundra 1 - changed.
-- [ ] `7000002` population level tundra 2 - changed.
-- [ ] `7000056` intermediate tundra 1.0 - changed.
-- [ ] `7001358` intermediate tundra 1.3 - changed.
+- [x] `7000000` population group tundra - changed.
+- [x] `7000001` population level tundra 1 - changed.
+- [x] `7000002` population level tundra 2 - changed.
+- [x] `7000056` intermediate tundra 1.0 - changed.
+- [x] `7001358` intermediate tundra 1.3 - changed.
 
 ### data/dlc01/config/game/asset/objects.xml
 
 Baseline: `data17.rda`.
 
-- [ ] `7000007` residence tier01 tundra estate - changed.
-- [ ] `7000012` public tundra 01 - changed.
-- [ ] `7000036` logistic tundra - changed.
-- [ ] `7001400` tundra pump slot 01 - changed.
-- [ ] `7001401` tundra pump slot 02 - changed.
-- [ ] `7001402` tundra pump slot 03 - changed.
-- [ ] `7001403` tundra pump slot 04 - changed.
-- [ ] `7001404` tundra pump slot 05 - changed.
-- [ ] `7001405` tundra pump slot 06 - changed.
-- [ ] `7001406` tundra pump slot 07 - changed.
-- [ ] `7001407` tundra pump 01 - changed.
-- [ ] `7001408` tundra pump 02 - changed.
-- [ ] `7001409` tundra pump 03 - changed.
-- [ ] `7001410` tundra pump 04 - changed.
-- [ ] `7001411` tundra pump 05 - changed.
-- [ ] `7001412` tundra pump 06 - changed.
-- [ ] `7001413` tundra pump 07 - changed.
-- [ ] `7001414` tundra drained pump 01 - changed.
-- [ ] `7001415` tundra drained pump 02 - changed.
-- [ ] `7001416` tundra drained pump 03 - changed.
-- [ ] `7001417` tundra drained pump 04 - changed.
-- [ ] `7001418` tundra drained pump 05 - changed.
-- [ ] `7001419` tundra drained pump 06 - changed.
-- [ ] `7001420` tundra drained pump 07 - changed.
+- [x] `7000007` residence tier01 tundra estate - changed.
+- [x] `7000012` public tundra 01 - changed.
+- [x] `7000036` logistic tundra - changed.
+- [x] `7001400` tundra pump slot 01 - changed.
+- [x] `7001401` tundra pump slot 02 - changed.
+- [x] `7001402` tundra pump slot 03 - changed.
+- [x] `7001403` tundra pump slot 04 - changed.
+- [x] `7001404` tundra pump slot 05 - changed.
+- [x] `7001405` tundra pump slot 06 - changed.
+- [x] `7001406` tundra pump slot 07 - changed.
+- [x] `7001407` tundra pump 01 - changed.
+- [x] `7001408` tundra pump 02 - changed.
+- [x] `7001409` tundra pump 03 - changed.
+- [x] `7001410` tundra pump 04 - changed.
+- [x] `7001411` tundra pump 05 - changed.
+- [x] `7001412` tundra pump 06 - changed.
+- [x] `7001413` tundra pump 07 - changed.
+- [x] `7001414` tundra drained pump 01 - changed.
+- [x] `7001415` tundra drained pump 02 - changed.
+- [x] `7001416` tundra drained pump 03 - changed.
+- [x] `7001417` tundra drained pump 04 - changed.
+- [x] `7001418` tundra drained pump 05 - changed.
+- [x] `7001419` tundra drained pump 06 - changed.
+- [x] `7001420` tundra drained pump 07 - changed.
 
 ### data/dlc01/config/game/asset/regions.xml
 
@@ -479,10 +479,10 @@ Baseline: `data17.rda`.
 
 Baseline: `data17.rda`.
 
-- [ ] `13000393` population level earth 5 - changed.
-- [ ] `13001051` sculpture unlock - changed.
-- [ ] `13001052` solar unlock - changed.
-- [ ] `13001053` logo unlock - changed.
+- [x] `13000393` population level earth 5 - changed.
+- [x] `13001051` sculpture unlock - changed.
+- [x] `13001052` solar unlock - changed.
+- [x] `13001053` logo unlock - changed.
 
 ### data/dlc03/config/game/asset/objects.xml
 
@@ -547,8 +547,8 @@ Baseline: `data17.rda`.
 
 Baseline: `data15.rda`.
 
-- [ ] `11000252` statue unhide - changed.
-- [ ] `11000253` statue unlock - changed.
+- [x] `11000252` statue unhide - changed.
+- [x] `11000253` statue unlock - changed.
 
 ### data/fcp02b/config/game/asset/objects.xml
 

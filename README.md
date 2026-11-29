@@ -29,9 +29,9 @@ The mod adds production chains for Organic Food, Fine Food, Sustenance Packs and
 
 The factory unlock configuration lists 200 Workers for Organic Food, 2,500 Operators for Fine Food, 150 Miners for Sustenance Packs and 3,000 Scientists for Thermal Shells. These are global population counters, and other prerequisites may apply.
 
-The Moon's Aeroponic Farm has an earlier configured unlock, moving from 150 Officers to 150 Miners in the compared game files.
+The Moon's Aeroponic Farm has an earlier configured unlock, moving from 150 Officers to 150 Miners in the compared game files. Three Frontiers ornament triggers also move from Synthetic-population thresholds to one Temperate Worker; see the [unlock comparison](working/mod-review/gameplay-comparison.md#unlock-configuration).
 
-The mod also adds small service buildings and Solar Panel Arrays for Temperate, Arctic, Moon and Tundra regions. Their configured population unlocks are listed in the [gameplay comparison](working/mod-review/gameplay-comparison.md#added-service-and-solar-buildings).
+The mod also adds small service buildings, regional stock markets, ornament groups and Solar Panel Arrays for Temperate, Arctic, Moon and Tundra regions. Their configured population unlocks are listed in the [gameplay comparison](working/mod-review/gameplay-comparison.md#added-service-and-solar-buildings).
 
 The mod also adds Central Warehouse and Elevator logistics buildings. Their configuration and unlocks are described in the [gameplay comparison](working/mod-review/gameplay-comparison.md#added-logistics-buildings).
 
@@ -47,7 +47,7 @@ The file comparison also found shorter timer values in many sector-project objec
 
 Regional storage and trader pools include the new goods in the Temperate, Arctic and Moon regions. The [gameplay comparison](working/mod-review/gameplay-comparison.md#regional-storage-and-traders) lists the goods by region.
 
-The exact changes are being investigated. See the [gameplay comparison](working/mod-review/gameplay-comparison.md), [work-in-progress findings](working/mod-review/findings.md) and [review checklist](working/mod-review/README.md) for the current evidence, including the Space Nutrition Factory and Orbit questions.
+The [gameplay comparison](working/mod-review/gameplay-comparison.md) documents the file-level changes. All detected asset records have an initial review, while localization, graphics references, archive precedence and game behavior remain under investigation. See the [coverage checklist](working/mod-review/coverage-checklist.md) and [fix list](working/mod-review/fix-list.md) for the remaining work.
 
 ## Reported issues
 

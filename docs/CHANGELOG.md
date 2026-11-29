@@ -2,6 +2,34 @@
 
 ## 2026-11-29
 
+- Updated the README to reflect the initial asset-review coverage and outstanding checks.
+
+- Audited all fourteen ornament-group records and documented variation counts and raw costs.
+
+- Audited the added service, fortification, solar and logistics buildings and documented their configuration fields.
+
+- Audited existing building graphics, blocking and construction fields; flagged duplicate Security Department blocking elements.
+
+- Audited the three regional stock-market definitions and documented their costs and promotion-right configuration.
+
+- Audited Orbit ornament costs and inputs and flagged their shared Expertise description for investigation.
+
+- Audited both FCP02 statue unhide and unlock trigger differences.
+
+- Audited the remaining Tundra residence, Community Center and logistics building changes.
+
+- Audited Tundra pump slot, stage and drained-pump cost fields.
+
+- Audited and documented all six Temperate bridge slot cost and timing changes.
+
+- Audited the four factory definitions and recorded an unusually high optional Biocatalysts amount for investigation.
+
+- Audited core and DLC unlock changes, recorded earlier Frontiers ornament triggers and flagged unresolved unlock references.
+
+- Documented the four dedicated factory modules, their configured factors and raw costs.
+
+- Audited population needs and regional menu-list changes, including a possible lead for missing buildings.
+
 - Traced changed Orbit kit-grant and shield-radius effects to research tiers across all five industry pairs.
 
 - Audited the 34 added sector-effect records and documented their groups, weights, links and optional-boost fields.
