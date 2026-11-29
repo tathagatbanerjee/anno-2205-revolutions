@@ -11,14 +11,14 @@ Revolutions expands Anno 2205 with new production chains, population needs, buil
 
 ## Install
 
-1. Download [anno-2205-revolutions-1.9.zip](https://github.com/tathagatbanerjee/anno-2205-revolutions/releases/download/v1.9/anno-2205-revolutions-1.9.zip) from the [1.9 release](https://github.com/tathagatbanerjee/anno-2205-revolutions/releases/tag/v1.9). Download the named ZIP, not the automatically generated source-code archives.
+1. Download [anno-2205-revolutions-1.9.zip](https://github.com/tathagatbanerjee/anno-2205-revolutions/releases/download/2026.11.29.1/anno-2205-revolutions-1.9.zip) from the [1.9 release](https://github.com/tathagatbanerjee/anno-2205-revolutions/releases/tag/2026.11.29.1). Download the named ZIP, not the automatically generated source-code archives.
 2. Extract the ZIP to a short path such as `C:\temp\anno`. It contains a single `data` folder with the mod files.
 3. Locate the game's installation folder using Steam's **Properties > Installed Files > Browse**, or the equivalent Ubisoft Connect option. Back up any existing `data` folder and inspect conflicts with other mods before merging.
 4. Copy the package's `data` folder into the game installation folder, next to `Bin` and `maindata`.
 5. Run the game once if needed, then close it. Open `Documents\Anno 2205\config\engine.ini`; Documents may be under OneDrive.
 6. Change `"PreferLocalFiles": false` to `"PreferLocalFiles": true`, save the file and launch the game.
 
-The 1.9 startup text identifies Revolutions and credits Annothek, Geniuswas and this fork. Its appearance has not yet been verified in game. Other mods that replace the same files may conflict.
+The 1.9 startup text identifies Revolutions and credits Annothek, Geniuswas and this fork. The 1.9 screen has been observed in one local game launch; gameplay and other languages still need testing. Other mods that replace the same files may conflict.
 
 ## Gameplay changes
 

@@ -2,6 +2,8 @@
 
 ## 2026-11-29
 
+- Changed the 1.9 release to the date-based tag `2026.11.29.1` and recorded a successful local startup-screen check. See [details](changelog/2026.11.29/2026.11.29.75.md).
+
 - Published the 1.9 package and updated installation links; recorded outstanding redistribution and in-game checks. See [details](changelog/2026.11.29/2026.11.29.74.md).
 
 - Archived the review, refreshed project documentation and startup credits, built a local 1.9 package and added generated localization with English fallbacks. See [details](changelog/2026.11.29/2026.11.29.73.md).
