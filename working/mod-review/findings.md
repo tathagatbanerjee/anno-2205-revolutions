@@ -14,13 +14,14 @@ Use a separate entry for each finding. Include evidence, unresolved questions an
 - **Reproduction and result**
 - **Remaining questions and sources**
 
-## Space Food Factory inputs
+## Space Nutrition Factory inputs
 
 - **Status** — observed in files, pending in-game verification.
 - **Mod revision** — upstream commit `9e6cc22c428ca3e12a98a04d2ac6d4505d7e5360`.
 - **Mod files** — `data/config/mod/earth/neueproduktion/produktion.xml` and `data/config/gui/texts_english.xml`.
-- **Observed difference** — the factory definition lists `organicfood` and `MoonCrops` as inputs. English descriptions mention organic food and moon ice in one place, and rice and moon ice in another.
-- **Remaining questions** — confirm which text the game displays, the displayed names of the configured inputs, and actual production in game.
+- **Observed difference** — the factory definition lists `organicfood` and `MoonCrops` as inputs. Its `BuildingDescriptionText` points to `14500082`, whose English text says organic food and moon ice. Another entry, `103482`, says rice and moon ice, but has not been linked to this factory.
+- **Name resolution** — `MoonCrops` maps to good `2001252`, named Moon Crops in the mod's English localization.
+- **Remaining questions** — confirm which factory description the game displays and actual production in game.
 
 ## Orbit limits
 
@@ -28,4 +29,6 @@ Use a separate entry for each finding. Include evidence, unresolved questions an
 - **Mod revision** — upstream commit `9e6cc22c428ca3e12a98a04d2ac6d4505d7e5360`.
 - **Mod files** — `data/dlc02/config/game/asset/science.xml`, `objects.xml`, and `data/config/mod/orbit/ornamente.xml`.
 - **Observed difference** — the mod increases certain shield-radius research values and retains build-permission requirements. Players report that additional workshop-shaped ornaments do not generate expertise.
+- **Workshop inputs** — all five functional workshop definitions add Sustenance Packs under `FactoryOptionalInputPredefined`. Their astronaut input and base Knowledge output match the extracted baseline. Existing optional-input output modifiers change from `409600` to `327680` in the compared definitions, while Sustenance Packs use `167936`.
+- **Ornament definitions** — all five workshop-shaped ornaments define raw astronaut input `40960` and Knowledge output `0`. Their cost definitions omit the `RequiresBuildPermission` field set to `1` in the functional workshop definitions. Defaults and runtime behaviour remain unverified.
 - **Remaining questions and sources** — verify module kit grants, functional workshop limits and ornaments in game. [Player discussion](https://www.reddit.com/r/anno/comments/1btaeq9/anno_2205_revolution_all_orbital_modules/)

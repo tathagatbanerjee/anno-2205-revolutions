@@ -8,14 +8,14 @@ The upstream English translation is based on Annothek's Revolutions Universus v1
 
 The earlier raw comparison was removed with the old investigation folder. Regenerate it from the installed game when needed, verify archive load order, and keep extracted game text outside this repository pending review.
 
-Use [findings.md](findings.md) to record evidence and in-game results as the investigation progresses.
+The [gameplay comparison](gameplay-comparison.md) summarizes preliminary file findings. The [asset inventory](asset-inventory.md) indexes detected changes by file, asset and field. [Coverage checklist](coverage-checklist.md) tracks the field-by-field audit, [method validation](method-validation.md) records baseline and scanner limitations, [findings](findings.md) records evidence, and the [fix and investigation list](fix-list.md) tracks potential corrections and open questions.
 
 ## Work to do
 
 - [ ] Record game version, enabled DLCs, mod revision and archive sources.
 - [ ] Verify how the game resolves files across its archives and identify the correct base-game versions.
 - [ ] Compare assets by identifier, resolve their names and units, and record player-facing changes.
-- [ ] Check the Space Food Factory descriptions against its configured inputs and in-game behaviour.
+- [ ] Check the Space Nutrition Factory descriptions against its configured inputs and in-game behaviour.
 - [ ] Reproduce reported solar-panel placement and missing-building issues before changing behaviour.
 - [ ] Document the Orbit changes and distinguish functional workshops from ornaments.
 - [ ] Validate proposed fixes with suitable in-game checks and record results.

@@ -21,18 +21,38 @@ Revolutions expands Anno 2205 with new goods and production chains, buildings an
 
 During startup, look for a loading screen headed **Anno 2205 Revolution Mod v1.8** with a credit for Geniuswas's English translation. We observed this screen on a Steam installation with the mod enabled, confirming that the game loaded the mod's startup content.
 
-One player reported that the screen did not appear even though the mod was working. As another check, inspect the rice farm's output in a new corporation. That player reported rice with the mod installed and organic food in the base game. [Installation discussion](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English/issues/1)
+One player reported that the screen did not appear even though the mod was working. As another check, inspect the rice farm's output in a new corporation. The selected base-game English text names good `2001002` “Organic Food”, while the mod names it “Rice”, consistent with the player's report. The factory definition uses the internal identifier `Rice` in both versions. [Installation discussion](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English/issues/1)
 
 ## Gameplay changes
 
-The upstream author describes new resources and production chains, buildings and ornaments, sector effects, balance adjustments and an Orbit DLC rework. The English version also changes several service buildings, water production and solar-panel costs.
+The mod adds production chains for Organic Food, Fine Food, Sustenance Packs and Thermal Shells. Population requirements change across the Temperate, Arctic, Moon and Tundra regions, including the Frontiers DLC's Synthetics. Orbit workshops have an additional optional Sustenance Packs input, and the mod adds sector effects, buildings and ornaments.
 
-The exact changes are being investigated. See the [work-in-progress findings](working/mod-review/findings.md) and [review checklist](working/mod-review/README.md) for the current evidence, including the Space Food Factory and Orbit questions.
+The factory unlock configuration lists 200 Workers for Organic Food, 2,500 Operators for Fine Food, 150 Miners for Sustenance Packs and 3,000 Scientists for Thermal Shells. These are global population counters, and other prerequisites may apply.
+
+The Moon's Aeroponic Farm has an earlier configured unlock, moving from 150 Officers to 150 Miners in the compared game files.
+
+The mod also adds small service buildings and Solar Panel Arrays for Temperate, Arctic, Moon and Tundra regions. Their configured population unlocks are listed in the [gameplay comparison](working/mod-review/gameplay-comparison.md#added-service-and-solar-buildings).
+
+The mod also adds Central Warehouse and Elevator logistics buildings. Their configuration and unlocks are described in the [gameplay comparison](working/mod-review/gameplay-comparison.md#added-logistics-buildings).
+
+The Arctic and Tundra Community Center definitions double both their raw Information capacity and active maintenance amounts compared with the selected base-game files.
+
+Orbit includes workshop-shaped ornaments in addition to functional workshops. The ornament definitions specify zero Knowledge output, while functional workshops retain a build-permission requirement. See the [Orbit comparison](working/mod-review/gameplay-comparison.md#orbit) for the file-level findings.
+
+The files also change Temperate bridge construction requirements, Tundra pump and Arctic ice-drill settings, and a pickup-project storehouse's storage limit. Details and unresolved units are in the [gameplay comparison](working/mod-review/gameplay-comparison.md).
+
+The file comparison also found shorter timer values in many sector-project objectives and extra stock-market unlock references in industry-dominance quests. Their complete in-game effects are still being reviewed.
+
+Regional storage and trader pools include the new goods in the Temperate, Arctic and Moon regions. The [gameplay comparison](working/mod-review/gameplay-comparison.md#regional-storage-and-traders) lists the goods by region.
+
+The exact changes are being investigated. See the [gameplay comparison](working/mod-review/gameplay-comparison.md), [work-in-progress findings](working/mod-review/findings.md) and [review checklist](working/mod-review/README.md) for the current evidence, including the Space Nutrition Factory and Orbit questions.
 
 ## Reported issues
 
 - A player reported that a failed solar-panel placement can leave an invisible collision area. They reported that reloading the game cleared it. [Issue #12](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English/issues/12)
 - A player reported mod buildings disappearing from an existing save's build menu while remaining available in a new save. The cause is unconfirmed. [Issue #11](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English/issues/11)
+- Some Orbit research descriptions in the English files retain the base-game kit and shield-radius numbers while the mod's effect fields specify larger values. The exact displayed and in-game behaviour still needs verification. See the [Orbit comparison](working/mod-review/gameplay-comparison.md#orbit).
+- Some English benefit labels contain placeholder text, and several text IDs have conflicting duplicate entries. Their effects on displayed text are under investigation. See the [fix list](working/mod-review/fix-list.md).
 
 ## Uninstall
 
