@@ -9,7 +9,7 @@ The comparison uses the highest-numbered matching extracted base-game archive, w
 
 **Provisional:** whole-file XML validation exposed malformed containers and two unmatched asset openings that the block scanner did not report. After XML cleanup, an independent parser count check matches the scanner for all 50 mod files and 31 selected baselines; the rerun reports the same 364 asset changes. This checks counts and recorded fields, not archive priority, omitted content or engine behavior. The audited count tracks review of captured differences, not validation of the files themselves. See [method validation](method-validation.md).
 
-**Checklist progress: 144 of 364 records audited.** This is a conservative recount, not a percentage of the complete mod analysis.
+**Checklist progress: 225 of 364 records audited.** This is a conservative recount, not a percentage of the complete mod analysis.
 
 ## Additional coverage outside this checklist
 
@@ -226,136 +226,136 @@ Baseline: `data13.rda`.
 
 Baseline: `no matching file`.
 
-- [ ] `14999992` stock market arctic ? not-in-same-baseline-file.
+- [ ] `14999992` stock market arctic - not-in-same-baseline-file.
 
 ### data/config/mod/earth/neueproduktion/produktion.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100080` Sushi Manufaktur ? not-in-same-baseline-file.
-- [ ] `14100082` Spacefood Fabrik ? not-in-same-baseline-file.
-- [ ] `14100084` Thermalhüllenfabrik ? not-in-same-baseline-file.
-- [ ] `14100088` Biokost ? not-in-same-baseline-file.
-- [ ] `14400080` Sushi Module ? not-in-same-baseline-file.
-- [ ] `14400082` Modul Nahrungspack ? not-in-same-baseline-file.
-- [ ] `14400084` Modul Thermalhüllen ? not-in-same-baseline-file.
-- [ ] `14400088` Module Biokost Fabrik ? not-in-same-baseline-file.
+- [ ] `14100080` Sushi Manufaktur - not-in-same-baseline-file.
+- [ ] `14100082` Spacefood Fabrik - not-in-same-baseline-file.
+- [ ] `14100084` Thermalhüllenfabrik - not-in-same-baseline-file.
+- [ ] `14100088` Biokost - not-in-same-baseline-file.
+- [ ] `14400080` Sushi Module - not-in-same-baseline-file.
+- [ ] `14400082` Modul Nahrungspack - not-in-same-baseline-file.
+- [ ] `14400084` Modul Thermalhüllen - not-in-same-baseline-file.
+- [ ] `14400088` Module Biokost Fabrik - not-in-same-baseline-file.
 
 ### data/config/mod/moon/boerse/boerse.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14999996` stock market arctic ? not-in-same-baseline-file.
+- [ ] `14999996` stock market arctic - not-in-same-baseline-file.
 
 ### data/config/mod/orbit/ornamente.xml
 
 Baseline: `no matching file`.
 
-- [ ] `20008028` orbit laboratory 01 ? not-in-same-baseline-file.
-- [ ] `20008030` orbit laboratory 02 ? not-in-same-baseline-file.
-- [ ] `20008032` orbit laboratory 03 ? not-in-same-baseline-file.
-- [ ] `20008034` orbit laboratory 04 ? not-in-same-baseline-file.
-- [ ] `20008036` orbit laboratory 05 ? not-in-same-baseline-file.
+- [ ] `20008028` orbit laboratory 01 - not-in-same-baseline-file.
+- [ ] `20008030` orbit laboratory 02 - not-in-same-baseline-file.
+- [ ] `20008032` orbit laboratory 03 - not-in-same-baseline-file.
+- [ ] `20008034` orbit laboratory 04 - not-in-same-baseline-file.
+- [ ] `20008036` orbit laboratory 05 - not-in-same-baseline-file.
 
 ### data/config/mod/special/boden_geschuetz/boden_geschuetz.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100114` public earth 01 ? not-in-same-baseline-file.
+- [ ] `14100114` public earth 01 - not-in-same-baseline-file.
 
 ### data/config/mod/special/bushaltestelle/bushaltestelle.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100100` Bushaltestelle ? not-in-same-baseline-file.
+- [ ] `14100100` Bushaltestelle - not-in-same-baseline-file.
 
 ### data/config/mod/special/grosses_geschuetz/grosses_geschuetz.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100116` public earth 01 ? not-in-same-baseline-file.
+- [ ] `14100116` public earth 01 - not-in-same-baseline-file.
 
 ### data/config/mod/special/kleines_geschuetz/kleines_geschuetz.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100118` public earth 01 ? not-in-same-baseline-file.
+- [ ] `14100118` public earth 01 - not-in-same-baseline-file.
 
 ### data/config/mod/special/laterne/laterne.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100104` public earth 01 ? not-in-same-baseline-file.
+- [ ] `14100104` public earth 01 - not-in-same-baseline-file.
 
 ### data/config/mod/special/lift/lift.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100106` logistic earth ? not-in-same-baseline-file.
+- [ ] `14100106` logistic earth - not-in-same-baseline-file.
 
 ### data/config/mod/special/mauer_1/mauer_1.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100110` public earth 01 ? not-in-same-baseline-file.
+- [ ] `14100110` public earth 01 - not-in-same-baseline-file.
 
 ### data/config/mod/special/mauer_2/mauer_2.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100112` public earth 01 ? not-in-same-baseline-file.
+- [ ] `14100112` public earth 01 - not-in-same-baseline-file.
 
 ### data/config/mod/special/solaranlage/solaranlage.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100092` Solaranlage Erde ? not-in-same-baseline-file.
-- [ ] `14100094` Solaranlage Arktis ? not-in-same-baseline-file.
-- [ ] `14100096` Solaranlage Mond ? not-in-same-baseline-file.
-- [ ] `14100098` Solaranlage Tundra ? not-in-same-baseline-file.
+- [ ] `14100092` Solaranlage Erde - not-in-same-baseline-file.
+- [ ] `14100094` Solaranlage Arktis - not-in-same-baseline-file.
+- [ ] `14100096` Solaranlage Mond - not-in-same-baseline-file.
+- [ ] `14100098` Solaranlage Tundra - not-in-same-baseline-file.
 
 ### data/config/mod/special/trails/trails.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100108` public earth 04 ? not-in-same-baseline-file.
+- [ ] `14100108` public earth 04 - not-in-same-baseline-file.
 
 ### data/config/mod/special/werbetafel/werbetafel.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100102` public earth 01 ? not-in-same-baseline-file.
+- [ ] `14100102` public earth 01 - not-in-same-baseline-file.
 
 ### data/config/mod/special/zentrallager/Zentrallager.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14100090` Zentrallager ? not-in-same-baseline-file.
+- [ ] `14100090` Zentrallager - not-in-same-baseline-file.
 
 ### data/config/mod/special/zierelemente/zierelemente.xml
 
 Baseline: `no matching file`.
 
-- [ ] `20008000` Personen ? not-in-same-baseline-file.
-- [ ] `20008002` Zierelemente ? not-in-same-baseline-file.
-- [ ] `20008004` Zierelemente ? not-in-same-baseline-file.
-- [ ] `20008006` lampen ? not-in-same-baseline-file.
-- [ ] `20008008` zäune etc ? not-in-same-baseline-file.
-- [ ] `20008010` Büsche Bäumer Gräser ? not-in-same-baseline-file.
-- [ ] `20008012` wildlife ? not-in-same-baseline-file.
-- [ ] `20008014` Werbetafeln ? not-in-same-baseline-file.
-- [ ] `20008016` steine ? not-in-same-baseline-file.
-- [ ] `20008018` minenzubehör ? not-in-same-baseline-file.
-- [ ] `20008020` parkteile ? not-in-same-baseline-file.
-- [ ] `20008024` HQ + Module ? not-in-same-baseline-file.
-- [ ] `20008022` Zier Raumhäfen ? not-in-same-baseline-file.
-- [ ] `20008026` Zier Militär ? not-in-same-baseline-file.
+- [ ] `20008000` Personen - not-in-same-baseline-file.
+- [ ] `20008002` Zierelemente - not-in-same-baseline-file.
+- [ ] `20008004` Zierelemente - not-in-same-baseline-file.
+- [ ] `20008006` lampen - not-in-same-baseline-file.
+- [ ] `20008008` zäune etc - not-in-same-baseline-file.
+- [ ] `20008010` Büsche Bäumer Gräser - not-in-same-baseline-file.
+- [ ] `20008012` wildlife - not-in-same-baseline-file.
+- [ ] `20008014` Werbetafeln - not-in-same-baseline-file.
+- [ ] `20008016` steine - not-in-same-baseline-file.
+- [ ] `20008018` minenzubehör - not-in-same-baseline-file.
+- [ ] `20008020` parkteile - not-in-same-baseline-file.
+- [ ] `20008024` HQ + Module - not-in-same-baseline-file.
+- [ ] `20008022` Zier Raumhäfen - not-in-same-baseline-file.
+- [ ] `20008026` Zier Militär - not-in-same-baseline-file.
 
 ### data/config/mod/tundra/boerse/boerse.xml
 
 Baseline: `no matching file`.
 
-- [ ] `14999994` stock market arctic ? not-in-same-baseline-file.
+- [ ] `14999994` stock market arctic - not-in-same-baseline-file.
 
 ### data/dlc01/config/game/asset/balancing.xml
 
@@ -418,13 +418,13 @@ Baseline: `data17.rda`.
 
 Baseline: `data16.rda`.
 
-- [ ] `12000027` population group orbit - changed.
-- [ ] `12000479` Unhide Orbit Modules - changed.
-- [ ] `12000474` Unlock Agriculture Laboratory - changed.
-- [ ] `12000475` Unlock Biotech Laboratory - changed.
-- [ ] `12000476` Unlock Electronics Laboratory - changed.
-- [ ] `12000477` Unlock Energy Laboratory - changed.
-- [ ] `12000478` Unlock Energy Laboratory - changed.
+- [x] `12000027` population group orbit - changed.
+- [x] `12000479` Unhide Orbit Modules - changed.
+- [x] `12000474` Unlock Agriculture Laboratory - changed.
+- [x] `12000475` Unlock Biotech Laboratory - changed.
+- [x] `12000476` Unlock Electronics Laboratory - changed.
+- [x] `12000477` Unlock Energy Laboratory - changed.
+- [x] `12000478` Unlock Energy Laboratory - changed.
 
 ### data/dlc02/config/game/asset/objects.xml
 
@@ -440,40 +440,40 @@ Baseline: `data17.rda`.
 
 Baseline: `data17.rda`.
 
-- [ ] `12000269` Active Effect Agriculture 07a - changed.
-- [ ] `12013070` Active Effect Agriculture 07b - changed.
-- [ ] `12000275` Active Effect Agriculture 10 - changed.
-- [ ] `12000277` Active Effect Agriculture 11 - changed.
-- [ ] `12000293` Active Effect Biotech 10 - changed.
-- [ ] `12000305` Active Effect Electronics 07a - changed.
-- [ ] `12000347` Active Effect Heavy Industry 10 - changed.
-- [ ] `12000369` Permanent Effect Agriculture - Biotech 01 - changed.
-- [ ] `12000371` Permanent Effect Agriculture - Biotech 03 - changed.
-- [ ] `12000373` Permanent Effect Agriculture - Biotech 05 - changed.
-- [ ] `12013522` Permanent Effect Agriculture - Biotech Vehicle 02 - changed.
-- [ ] `12013523` Permanent Effect Agriculture - Biotech Vehicle 03 - changed.
-- [ ] `12000388` Permanent Effect Biotech - Electronics 02 - changed.
-- [ ] `12000389` Permanent Effect Biotech - Electronics 03 - changed.
-- [ ] `12000390` Permanent Effect Biotech - Electronics 04 - changed.
-- [ ] `12000391` Permanent Effect Biotech - Electronics 05 - changed.
-- [ ] `12013525` Permanent Effect Biotech - Electronics Vehicle 02 - changed.
-- [ ] `12013524` Permanent Effect Biotech - Electronics Vehicle 03 - changed.
-- [ ] `12000405` Permanent Effect Electronics - Energy 01 - changed.
-- [ ] `12000407` Permanent Effect Electronics - Energy 03 - changed.
-- [ ] `12000409` Permanent Effect Electronics - Energy 05 - changed.
-- [ ] `12013526` Permanent Effect Electronics - Energy Vehicle 02 - changed.
-- [ ] `12013527` Permanent Effect Electronics - Energy Vehicle 03 - changed.
-- [ ] `12000424` Permanent Effect Energy - Heavy Industry 02 - changed.
-- [ ] `12000425` Permanent Effect Energy - Heavy Industry 03 - changed.
-- [ ] `12000426` Permanent Effect Energy - Heavy Industry 04 - changed.
-- [ ] `12000427` Permanent Effect Energy - Heavy Industry 05 - changed.
-- [ ] `12013528` Permanent Effect Energy - Heavy Industry Vehicle 02 - changed.
-- [ ] `12013529` Permanent Effect Energy - Heavy Industry Vehicle 03 - changed.
-- [ ] `12000441` Permanent Effect Heavy Industry - Agriculture 01 - changed.
-- [ ] `12000443` Permanent Effect Heavy Industry - Agriculture 03 - changed.
-- [ ] `12000445` Permanent Effect Heavy Industry - Agriculture 05 - changed.
-- [ ] `12013530` Permanent Effect Heavy Industry - Agriculture Vehicle 02 - changed.
-- [ ] `12013531` Permanent Effect Heavy Industry - Agriculture Vehicle 03 - changed.
+- [x] `12000269` Active Effect Agriculture 07a - changed.
+- [x] `12013070` Active Effect Agriculture 07b - changed.
+- [x] `12000275` Active Effect Agriculture 10 - changed.
+- [x] `12000277` Active Effect Agriculture 11 - changed.
+- [x] `12000293` Active Effect Biotech 10 - changed.
+- [x] `12000305` Active Effect Electronics 07a - changed.
+- [x] `12000347` Active Effect Heavy Industry 10 - changed.
+- [x] `12000369` Permanent Effect Agriculture - Biotech 01 - changed.
+- [x] `12000371` Permanent Effect Agriculture - Biotech 03 - changed.
+- [x] `12000373` Permanent Effect Agriculture - Biotech 05 - changed.
+- [x] `12013522` Permanent Effect Agriculture - Biotech Vehicle 02 - changed.
+- [x] `12013523` Permanent Effect Agriculture - Biotech Vehicle 03 - changed.
+- [x] `12000388` Permanent Effect Biotech - Electronics 02 - changed.
+- [x] `12000389` Permanent Effect Biotech - Electronics 03 - changed.
+- [x] `12000390` Permanent Effect Biotech - Electronics 04 - changed.
+- [x] `12000391` Permanent Effect Biotech - Electronics 05 - changed.
+- [x] `12013525` Permanent Effect Biotech - Electronics Vehicle 02 - changed.
+- [x] `12013524` Permanent Effect Biotech - Electronics Vehicle 03 - changed.
+- [x] `12000405` Permanent Effect Electronics - Energy 01 - changed.
+- [x] `12000407` Permanent Effect Electronics - Energy 03 - changed.
+- [x] `12000409` Permanent Effect Electronics - Energy 05 - changed.
+- [x] `12013526` Permanent Effect Electronics - Energy Vehicle 02 - changed.
+- [x] `12013527` Permanent Effect Electronics - Energy Vehicle 03 - changed.
+- [x] `12000424` Permanent Effect Energy - Heavy Industry 02 - changed.
+- [x] `12000425` Permanent Effect Energy - Heavy Industry 03 - changed.
+- [x] `12000426` Permanent Effect Energy - Heavy Industry 04 - changed.
+- [x] `12000427` Permanent Effect Energy - Heavy Industry 05 - changed.
+- [x] `12013528` Permanent Effect Energy - Heavy Industry Vehicle 02 - changed.
+- [x] `12013529` Permanent Effect Energy - Heavy Industry Vehicle 03 - changed.
+- [x] `12000441` Permanent Effect Heavy Industry - Agriculture 01 - changed.
+- [x] `12000443` Permanent Effect Heavy Industry - Agriculture 03 - changed.
+- [x] `12000445` Permanent Effect Heavy Industry - Agriculture 05 - changed.
+- [x] `12013530` Permanent Effect Heavy Industry - Agriculture Vehicle 02 - changed.
+- [x] `12013531` Permanent Effect Heavy Industry - Agriculture Vehicle 03 - changed.
 
 ### data/dlc03/config/game/asset/balancing.xml
 
@@ -570,43 +570,43 @@ Baseline: `data17.rda`.
 
 Baseline: `data17.rda`.
 
-- [ ] `14001654` High Insolation negative - changed.
-- [ ] `14001658` Marsh Soil negative - changed.
-- [ ] `14002104` Flood Plain positive - changed.
-- [ ] `14002114` Katabatic Winds negative - changed.
-- [ ] `14002129` Stratospheric Warming positive - changed.
-- [ ] `14002145` Peak Libration negative - changed.
-- [ ] `140000019` Reiche Helium-3-Vorkommen ? not-in-same-baseline-file.
-- [ ] `140000020` Tiefe Silikon-Vorkommen ? not-in-same-baseline-file.
-- [ ] `140000022` Tiefe Diamanten-Vorkommen ? not-in-same-baseline-file.
-- [ ] `140000024` Tiefe Titan-Vorkommen ? not-in-same-baseline-file.
-- [ ] `140000026` Naturgas positive ? not-in-same-baseline-file.
-- [ ] `140000028` Naturgas negative ? not-in-same-baseline-file.
-- [ ] `140000030` Nassreisanbau positive ? not-in-same-baseline-file.
-- [ ] `140000032` Nassreisanbau negative ? not-in-same-baseline-file.
-- [ ] `140000034` Edler Tropfen positive ? not-in-same-baseline-file.
-- [ ] `140000036` Edler Tropfen negative ? not-in-same-baseline-file.
-- [ ] `140000038` Tiefes Wasser positive ? not-in-same-baseline-file.
-- [ ] `140000040` Tiefe Wasser negative ? not-in-same-baseline-file.
-- [ ] `140000042` Kuenstliche Intelligenz positive ? not-in-same-baseline-file.
-- [ ] `140000044` Kuenstliche Intelligenz negative ? not-in-same-baseline-file.
-- [ ] `140000046` Hochspannung positive ? not-in-same-baseline-file.
-- [ ] `140000048` Hochspannung negative ? not-in-same-baseline-file.
-- [ ] `140000050` Fachpersonal positive ? not-in-same-baseline-file.
-- [ ] `140000052` Fachpersonal negative ? not-in-same-baseline-file.
-- [ ] `140000054` Klimawandel positive ? not-in-same-baseline-file.
-- [ ] `140000056` Klimawandel negative ? not-in-same-baseline-file.
-- [ ] `140000058` Optimierte Schaltkreise positive ? not-in-same-baseline-file.
-- [ ] `140000060` Optimierte Schaltkreise negative ? not-in-same-baseline-file.
-- [ ] `140000062` Billig Löhne positive ? not-in-same-baseline-file.
-- [ ] `140000064` Billig Löhne negative ? not-in-same-baseline-file.
-- [ ] `140000066` Quantencomputer positive ? not-in-same-baseline-file.
-- [ ] `140000068` Quantencomputer negative ? not-in-same-baseline-file.
-- [ ] `140000070` Anti-G-Werkstätten positive ? not-in-same-baseline-file.
-- [ ] `140000072` Anti-G-Werkstätten negative ? not-in-same-baseline-file.
-- [ ] `140000074` schöner wohnen positive ? not-in-same-baseline-file.
-- [ ] `140000076` schöner wohnen negative ? not-in-same-baseline-file.
-- [ ] `140000078` unberühtes Land positive ? not-in-same-baseline-file.
-- [ ] `140000080` unberühtes Land negative ? not-in-same-baseline-file.
-- [ ] `140000082` Highway Thru Hell positive ? not-in-same-baseline-file.
-- [ ] `140000084` Highway Thru Hell negative ? not-in-same-baseline-file.
+- [x] `14001654` High Insolation negative - changed.
+- [x] `14001658` Marsh Soil negative - changed.
+- [x] `14002104` Flood Plain positive - changed.
+- [x] `14002114` Katabatic Winds negative - changed.
+- [x] `14002129` Stratospheric Warming positive - changed.
+- [x] `14002145` Peak Libration negative - changed.
+- [x] `140000019` Reiche Helium-3-Vorkommen - not-in-same-baseline-file.
+- [x] `140000020` Tiefe Silikon-Vorkommen - not-in-same-baseline-file.
+- [x] `140000022` Tiefe Diamanten-Vorkommen - not-in-same-baseline-file.
+- [x] `140000024` Tiefe Titan-Vorkommen - not-in-same-baseline-file.
+- [x] `140000026` Naturgas positive - not-in-same-baseline-file.
+- [x] `140000028` Naturgas negative - not-in-same-baseline-file.
+- [x] `140000030` Nassreisanbau positive - not-in-same-baseline-file.
+- [x] `140000032` Nassreisanbau negative - not-in-same-baseline-file.
+- [x] `140000034` Edler Tropfen positive - not-in-same-baseline-file.
+- [x] `140000036` Edler Tropfen negative - not-in-same-baseline-file.
+- [x] `140000038` Tiefes Wasser positive - not-in-same-baseline-file.
+- [x] `140000040` Tiefe Wasser negative - not-in-same-baseline-file.
+- [x] `140000042` Kuenstliche Intelligenz positive - not-in-same-baseline-file.
+- [x] `140000044` Kuenstliche Intelligenz negative - not-in-same-baseline-file.
+- [x] `140000046` Hochspannung positive - not-in-same-baseline-file.
+- [x] `140000048` Hochspannung negative - not-in-same-baseline-file.
+- [x] `140000050` Fachpersonal positive - not-in-same-baseline-file.
+- [x] `140000052` Fachpersonal negative - not-in-same-baseline-file.
+- [x] `140000054` Klimawandel positive - not-in-same-baseline-file.
+- [x] `140000056` Klimawandel negative - not-in-same-baseline-file.
+- [x] `140000058` Optimierte Schaltkreise positive - not-in-same-baseline-file.
+- [x] `140000060` Optimierte Schaltkreise negative - not-in-same-baseline-file.
+- [x] `140000062` Billig Löhne positive - not-in-same-baseline-file.
+- [x] `140000064` Billig Löhne negative - not-in-same-baseline-file.
+- [x] `140000066` Quantencomputer positive - not-in-same-baseline-file.
+- [x] `140000068` Quantencomputer negative - not-in-same-baseline-file.
+- [x] `140000070` Anti-G-Werkstätten positive - not-in-same-baseline-file.
+- [x] `140000072` Anti-G-Werkstätten negative - not-in-same-baseline-file.
+- [x] `140000074` schöner wohnen positive - not-in-same-baseline-file.
+- [x] `140000076` schöner wohnen negative - not-in-same-baseline-file.
+- [x] `140000078` unberühtes Land positive - not-in-same-baseline-file.
+- [x] `140000080` unberühtes Land negative - not-in-same-baseline-file.
+- [x] `140000082` Highway Thru Hell positive - not-in-same-baseline-file.
+- [x] `140000084` Highway Thru Hell negative - not-in-same-baseline-file.

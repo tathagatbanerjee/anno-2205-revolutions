@@ -37,6 +37,8 @@ The mod also adds Central Warehouse and Elevator logistics buildings. Their conf
 
 The Arctic and Tundra Community Center definitions double both their raw Information capacity and active maintenance amounts compared with the selected base-game files.
 
+Orbit research also changes module-kit and link-kit grants and shield-radius values across the five industry pairs. Some research tiers reference multiple changed kit-grant effects; the game's combined result has not been verified.
+
 Orbit includes workshop-shaped ornaments in addition to functional workshops. The ornament definitions specify zero Knowledge output, while functional workshops retain a build-permission requirement. See the [Orbit comparison](working/mod-review/gameplay-comparison.md#orbit) for the file-level findings.
 
 The files also change Temperate bridge construction requirements, Tundra pump and Arctic ice-drill settings, and a pickup-project storehouse's storage limit. Details and unresolved units are in the [gameplay comparison](working/mod-review/gameplay-comparison.md).

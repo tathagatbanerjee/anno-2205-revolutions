@@ -75,6 +75,12 @@ This list tracks issues found in the English Revolutions files and reported by p
 - **Next investigation** - map each file to its include and intended nesting, identify all errors rather than just the first, and determine a minimal correction. Check the game loader before assuming any particular reported issue is caused by these errors.
 - **Status** - container cleanup applied to 14 included files; production groups were aligned with the base-game hierarchy, and bare ampersands were escaped in both localization files. All 50 mod XML files now pass both XML parsers. Captured asset blocks and decoded localization text were preserved. Game-loader impact remains unverified.
 
+### Orbit link-kit raw amount is slightly above the apparent round value
+
+- **Evidence** - 25 Orbit permanent effects set resource `12000055` to raw `573444`. This is four units above `140 * 4096`; the German description says 140 connectors, and the same effects use `229376` for the other kit, equal to `56 * 4096`.
+- **Next investigation** - establish the resource scale, rounding and intended value before changing all 25 occurrences. The difference may have no visible effect.
+- **Status** - configuration discrepancy identified; a defect and its impact are not established.
+
 ### Duplicate Superalloys upgrade cost on the Temperate tier 4 estate
 
 - **Evidence** - residence `1000194` has two `Superalloys` elements, each with amount `10000`, inside the same `UpgradeCost` block. The selected baseline asset has no corresponding block.

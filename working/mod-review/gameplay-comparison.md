@@ -138,7 +138,7 @@ The `Uplay Resource Package` definition increases each of its four raw resource 
 - Ten research effects change `IncreaseOrbitBuildRadius` from `1` to `3`. Several permanent research effects increase two gifted-resource amounts. The mod's German localization describes the kit reward as 56 orbital module kits and 140 connectors, compared with 4 and 10 in the extracted baseline. The technology requirements and full set of rewards need further mapping.
 - The English research descriptions still say **+4 Orbital Module Kits, +10 Orbital Links Kits** and **+1 Orbital Shield Radius** for the affected description IDs. Those descriptions conflict with the changed effect fields and German translation, which says +56 kits, +140 links and +3 radius. The displayed wording and engine interpretation have not been tested in game.
 - Functional workshop definitions retain build-permission requirements. The five separate workshop-shaped ornament definitions each specify an astronaut input of raw `40960` and a Knowledge output of `0`. Their cost definitions omit `RequiresBuildPermission`, which is present and set to `1` on the corresponding functional workshops. The game may apply defaults or other rules, so in-game effects are not established by these fields alone.
-- The Orbit balancing file adds the five workshop ornaments to its ornamental-building list. Each functional laboratory unlock action also unlocks its corresponding ornament, and the Orbit module unhide action includes all five. These actions are in `data/dlc02/config/game/asset/balancing.xml`.
+- The Orbit population-group asset gains an explicit ornamental-building list containing twelve entries, including the five workshop ornaments. The selected baseline asset has no explicit list, so inherited defaults remain a question. Each functional laboratory unlock action also unlocks its corresponding ornament, and the Orbit module unhide action includes all five. These actions are in `data/dlc02/config/game/asset/balancing.xml`.
 
 Orbit sources include `data/dlc02/config/game/asset/objects.xml`, `science.xml` and `data/config/mod/orbit/ornamente.xml`.
 
@@ -154,15 +154,27 @@ These names are taken from the mod's English technology definitions. Each listed
 | Consumption Damper | Adds Fine Food and Thermal Shells to its population goods-input factor list, each with raw `Factor` `20480`. |
 | Austerity Policy | Adds Organic Food, Fine Food and Sustenance Packs to its population goods-input factor list, each with raw `Factor` `-40960`. |
 
-The English technology descriptions describe Dietary Supplement as reducing agricultural consumption by 15%, and Austerity Policy as reducing goods consumption and workforce by 10% in Temperate regions. The raw factor encoding and scope of every added good still need independent verification. Two other changed effect entries, `12013070` and `12000305`, were not referenced by a direct `ActiveEffect` or `PermanentEffect` link in this file, so their availability remains unresolved.
+The English technology descriptions describe Dietary Supplement as reducing agricultural consumption by 15%, and Austerity Policy as reducing goods consumption and workforce by 10% in Temperate regions. The raw factor encoding and scope of every added good still need independent verification. Two other changed effect entries were not referenced by a direct `ActiveEffect` or `PermanentEffect` link in this file, so their availability remains unresolved. Agriculture effect `12013070` adds Organic Food, Fine Food and Sustenance Packs to both increased trade income and reduced trade expense, each with a configured percentage of 50. Electronics effect `12000305` adds Thermal Shells to reduced trade expense at 50. These are effect definitions, not verified available technologies.
 
 ### Permanent station upgrades
 
-The English names linked by the research entries are **Support Structure**, **Shield Reinforcement** and **Workshop Expansion**. Across the five adjacent industry pairs, changed permanent effect records alter the two kit resource amounts from raw `16384` and `40960` to `229376` and `573444`. Ten effects change shield radius from `1` to `3`. Some research entries reference more than one permanent effect, so these records should not be interpreted as the total grant for a completed station without tracing each technology and its unlocks.
+The English names linked by the research entries are **Support Structure**, **Shield Reinforcement** and **Workshop Expansion**. Across the five adjacent industry pairs, 25 permanent effect records alter the two kit resource amounts from raw `16384` and `40960` to `229376` and `573444`. Ten effects change shield radius from `1` to `3`. The value `573444` is four units above `140 * 4096`, while the other changed value, `229376`, equals `56 * 4096`; the scale and whether the difference matters remain unverified. Some research entries reference more than one permanent effect, so these records should not be interpreted as the total grant for a completed station without tracing each technology and its unlocks.
+
+The affected research links can be narrowed down further. The table counts changed permanent-effect references in each research asset; it does not prove how the game combines multiple referenced effects.
+
+| Industry pair | Research tiers with one changed kit-grant effect | Tiers with two changed kit-grant effects | Tiers with a changed radius effect |
+| --- | --- | --- | --- |
+| Agriculture - Biotech | 01, 02, 03, 04, 05 | None | 03, 05 |
+| Biotech - Electronics | 03 | 02, 04 | 03, 05 |
+| Electronics - Energy | 01, 02, 03, 04, 05 | None | 03, 05 |
+| Energy - Heavy Industry | 03 | 02, 04 | 03, 05 |
+| Heavy Industry - Agriculture | 01, 02, 03, 04, 05 | None | 03, 05 |
+
+A blank tier in the grant columns means no *changed* kit-grant effect was found through these direct links; it does not rule out unchanged or indirectly linked rewards. English text maps resource `12000091` to Orbital Module Kit and `12000055` to Orbital Link Kit. The five functional workshop definitions still require build permission, so these increased research grants do not by themselves establish an unlimited number of functional workshops.
 
 ## Buildings and sectors
 
-The mod adds factory, solar installation, stock-market and decoration definitions, and changes existing building configurations and build-menu lists. The English translation's README documents changes to the Desalinization Plant, Organic Food Factory, Billboard, Street Lamp, Bus Stop, Trials Fusion Arcade and Solar Panel Array. Their exact values and unlock conditions remain to be compared.
+The mod adds factory, solar installation, stock-market and decoration definitions, and changes existing building configurations and build-menu lists. Configuration findings and unresolved values are recorded below and in the production section.
 
 ### Added service and solar buildings
 
@@ -191,6 +203,8 @@ The Arctic and Tundra Community Center definitions double their raw Information 
 
 The shared `All Good Production Facilities` upgrade pool adds the Organic Food Factory, Health Food Manufactory, Space Nutrition Factory and Thermal Shell Factory. Effects that target that pool can therefore include those factories, subject to the engine's other application rules. Sources are `data/config/game/asset/objects/buildings.xml`, `data/dlc01/config/game/asset/objects.xml` and `data/fcp02b/config/game/asset/objects.xml`.
 
+Six existing sector-effect records change only their icon path in the detected comparison: High Insolation, Marsh Soil, Flood Plain, Katabatic Winds, Stratospheric Warming and Peak Libration. Their existing underlying effect fields are unchanged in those records. Source: `data/fcp02b/config/game/asset/sector_effects.xml`.
+
 The sector-effect file contains 34 asset IDs absent from the corresponding extracted baseline file. Some are paired as a main effect and a linked subeffect. Their internal names, pool assignment and displayed descriptions still need checking. The following new standalone deposit effects each specify a **20% output productivity increase** for the named building.
 
 | Region | Affected building | Effect |
@@ -200,7 +214,7 @@ The sector-effect file contains 34 asset IDs absent from the corresponding extra
 | Temperate | Diamond Mine | +20% output productivity |
 | Moon | Titanium Mine | +20% output productivity |
 
-Other new paired effects include internal names corresponding to natural gas, rice cultivation, deep water, artificial intelligence, high voltage, skilled workers and climate change. For example, the Tundra natural-gas effect specifies +30% output productivity for the Drilling Rig and links to an effect specifying +1 logistics usage for manufacturing facilities. The complete effects, assignment pools and display names need further mapping.
+All 34 records appear under the `Permanent > Mixed` configuration group and specify `IsPermanent` as `1`. The four deposit entries have raw selection weight `5`; the main records for Overclocker and Gravitational Field use `15`, and the other 13 main paired effects use `20`. The 15 linked subeffects do not specify a weight. These fields do not establish actual selection probabilities or whether a particular sector receives an effect. Other new paired effects include internal names corresponding to natural gas, rice cultivation, deep water, artificial intelligence, high voltage, skilled workers and climate change. For example, the Tundra natural-gas effect specifies +30% output productivity for the Drilling Rig and links to an effect specifying +1 logistics usage for manufacturing facilities. The complete effects, assignment pools and display names need further mapping.
 
 The mod's English text gives the following names and descriptions to the paired effects. These are localization descriptions, and the exact values and affected-object references still need cross-checking against their definitions.
 
@@ -244,9 +258,11 @@ The following pairs have been traced to named building or industry references. T
 | Pristine Land | +30% output productivity for Moss Plantations and Drilling Rigs | +15% energy maintenance for Moss Plantations and Drilling Rigs |
 | Heavy Snowfall | +15% output productivity for manufacturing facilities | +2 logistics usage for manufacturing facilities |
 
+Among these 34 records, 11 positive entries specify raw `OptionalBoost/OutputFactor` `122880`, including Heavy Snowfall; three negative entries specify `-61440` and one specifies `-122880`. How those values interact with the ordinary productivity field is not established.
+
 Sources are `data/fcp02b/config/game/asset/sector_effects.xml` and the English names in `data/config/game/asset/objects/buildings.xml` and `data/config/gui/texts_english.xml`.
 
-The Mineral Drops description says wind yields increase, while its referenced object `1000214` is named Vineyard in the English building definition. Wetland's main target is a good rather than an identified building. Heavy Snowfall's main effect has a 15% productivity field but an `OptionalBoost/OutputFactor` of `122880`, the same raw value used by the 30% effects. These cases need engine interpretation before treating the displayed descriptions or all numeric fields as equivalent.
+The Mineral Drops description says wind yields increase, while its referenced object `1000214` is named Vineyard in the English building definition. The fork also removes a stray `>` from this effect's metadata; this does not change its configured target or values. Wetland's main target is a good rather than an identified building. Heavy Snowfall's main effect has a 15% productivity field but an `OptionalBoost/OutputFactor` of `122880`, the same raw value used by the 30% effects. These cases need engine interpretation before treating the displayed descriptions or all numeric fields as equivalent.
 
 ## Comparison limitations
 

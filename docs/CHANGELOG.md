@@ -2,6 +2,14 @@
 
 ## 2026-11-29
 
+- Traced changed Orbit kit-grant and shield-radius effects to research tiers across all five industry pairs.
+
+- Audited the 34 added sector-effect records and documented their groups, weights, links and optional-boost fields.
+
+- Removed a stray character from the Mineral Drops sector-effect metadata.
+
+- Audited Orbit research and unlock records, reviewed six sector-effect icon changes and flagged a raw kit-amount discrepancy for investigation.
+
 - Compared the duplicated Superalloys upgrade entry with the preceding estate tiers and baseline.
 
 - Corrected the English and German Space Nutrition Factory descriptions to name their configured Moon Crops input.
