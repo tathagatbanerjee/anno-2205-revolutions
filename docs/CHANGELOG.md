@@ -2,6 +2,14 @@
 
 ## 2026-11-29
 
+- Aligned Pristine Land text, normalized Heavy Snowfall and Orbit kit factors, and removed duplicate ticker goods.
+
+- Resolved the remaining duplicate English text entries using base-game UI context and traced the separate Vacuum packing station description.
+
+- Set the Space Nutrition Factory optional Biocatalysts amount to a consistent, untested starting value.
+
+- Corrected the Wetland effect target and descriptions, removed two duplicate building fields, and broadened the Biocatalysts comparison.
+
 - Removed ten unresolved early unlock references while preserving the corresponding buildings and their actual modules.
 
 - Restored Rice to the Temperate settlement unlock action and documented the ten unresolved IDs' matching building-ID pattern.

@@ -19,7 +19,7 @@ Use a separate entry for each finding. Include evidence, unresolved questions an
 - **Status** — observed in files, pending in-game verification.
 - **Mod revision** — upstream commit `9e6cc22c428ca3e12a98a04d2ac6d4505d7e5360`.
 - **Mod files** — `data/config/mod/earth/neueproduktion/produktion.xml` and `data/config/gui/texts_english.xml`.
-- **Observed difference** — the factory definition lists `organicfood` and `MoonCrops` as inputs. Its `BuildingDescriptionText` points to `14500082`, whose original English text said organic food and moon ice. The fork now names Moon Crops in both English and German descriptions. Another entry, `103482`, says rice and moon ice, but has not been linked to this factory.
+- **Observed difference** — the factory definition lists `organicfood` and `MoonCrops` as inputs. Its `BuildingDescriptionText` points to `14500082`, whose original English text said organic food and moon ice. The fork now names Moon Crops in both English and German descriptions. Entry `103482` says rice and moon ice; the selected base-game text asset identifies it as a Vacuum packing station object-menu description, and no direct link from the mod factory was found. The text is unchanged from the selected baseline.
 - **Name resolution** — `MoonCrops` maps to good `2001252`, named Moon Crops in the mod's English localization.
 - **Remaining questions** — confirm which factory description the game displays and actual production in game.
 

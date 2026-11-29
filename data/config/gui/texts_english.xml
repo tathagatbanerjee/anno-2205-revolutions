@@ -41,11 +41,7 @@
     </Text>
     <Text>
       <GUID>117907</GUID>
-      <Text>current Level: [CORPORATION_LEVEL]</Text>
-    </Text>
-    <Text>
-      <GUID>121309</GUID>
-      <Text>Manpower Cost</Text>
+      <Text>Current Level: [CORPORATION_LEVEL]</Text>
     </Text>
     <Text>
       <GUID>140001670</GUID>
@@ -113,7 +109,7 @@
     </Text>
 	    <Text>
       <GUID>140001967</GUID>
-      <Text>Health food production requires less input, but vitamin production is impaired.</Text>
+      <Text>Health Food Manufactories have increased output, but Vitamin Condenser production is impaired.</Text>
     </Text>
 	    <Text>
       <GUID>140001969</GUID>
@@ -161,7 +157,7 @@
     </Text>
 	    <Text>
       <GUID>140001991</GUID>
-      <Text>Moss and drilled resources have higher yields, but all production facilities require more manpower.</Text>
+      <Text>Moss Plantations and Drilling Rigs have higher yields but require more energy.</Text>
     </Text>
 	    <Text>
       <GUID>140001993</GUID>
@@ -12566,10 +12562,6 @@
     <Text>
       <GUID>108461</GUID>
       <Text>until bankruptcy. Reach a positive credit balance to pause the timer.&lt;br /&gt;Accumulate 5,000 credits to fully avert bankruptcy.</Text>
-    </Text>
-    <Text>
-      <GUID>117907</GUID>
-      <Text>Level [CORPORATION_LEVEL]</Text>
     </Text>
     <Text>
       <GUID>119978</GUID>

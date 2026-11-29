@@ -113,7 +113,7 @@
     </Text>
 	    <Text>
       <GUID>140001967</GUID>
-      <Text>Sushi Manufakturen benötigen weniger Waren, aber die Produktion von Saftkeltereien ist beeinträchtigt.</Text>
+      <Text>Sushi Manufakturen liefern mehr Ertrag, aber die Produktion von Saftkeltereien ist beeinträchtigt.</Text>
     </Text>
 	    <Text>
       <GUID>140001969</GUID>
@@ -161,7 +161,7 @@
     </Text>
 	    <Text>
       <GUID>140001991</GUID>
-      <Text>Moosplantagen und Bohrtürme liefern höhere Erträge, aber alle Produktion benötigen mehr Arbeitskarft.</Text>
+      <Text>Moosplantagen und Bohrtürme liefern höhere Erträge, benötigen aber mehr Energie.</Text>
     </Text>
 	    <Text>
       <GUID>140001993</GUID>

@@ -31,10 +31,10 @@ The four factory definitions have the following raw construction and active-main
 | --- | --- | --- | --- |
 | Organic Food Factory | Credits `1500`, Biopolymers `5000` | `2726 / 122880 / 40960` | Biocatalysts `68263` |
 | Health Food Manufactory | Credits `15000`, Biopolymers `10000`, Robots `15000` | `6823 / 122880 / 81920` | Biocatalysts `68263` |
-| Space Nutrition Factory | Credits `60000`, Titanium Plating `30000` | `61440 / 122880 / 409600` | Biocatalysts `1024000` |
+| Space Nutrition Factory | Credits `60000`, Titanium Plating `30000` | `61440 / 122880 / 409600` | Biocatalysts `68263` |
 | Thermal Shell Factory | Credits `50000`, Superalloys `10000`, Metal Foam `12000` | `98304 / 450560 / 491520` | Aerogel `273063` |
 
-Each factory specifies six primary and five secondary module-limit entries, all tied to that factory's listed intermediate level. The Space Nutrition Factory's Biocatalysts amount is much larger than the `68263` in the other two new Biocatalysts factories and the selected base-game Moon Aeroponic Farm and Space Galley. This is a possible balance discrepancy, not proof that the configured value is wrong. The Thermal Shell Factory also specifies a raw shield radius of `14`; its runtime effect remains unverified.
+Each factory specifies six primary and five secondary module-limit entries, all tied to that factory's listed intermediate level. The fork changes the Space Nutrition Factory's Biocatalysts amount from upstream `1024000` to `68263`, matching the other two new Biocatalysts factories and the selected base-game Moon Aeroponic Farm and Space Galley. This is a chosen starting balance, not a confirmed original error: a wider base-game sample has varied amounts, including `1024000` at the Neutronium Lab. Displayed rates and gameplay balance remain unverified. The Thermal Shell Factory also specifies a raw shield radius of `14`; its runtime effect remains unverified.
 
 ### Production modules
 
@@ -111,7 +111,7 @@ The added Central Warehouse (`14100090`) and Elevator (`14100106`) use the `Stor
 
 Several residence definitions add explicit credit upgrade costs where the selected baseline asset has no `Credits` entry. Temperate standard residence tiers 1-3 specify raw amounts `2`, `25` and `250`; Temperate estate tiers 1-3 specify `10`, `100` and `1000`; the Arctic tier 1 estate specifies `250`. Missing entries can inherit defaults, so these values alone do not establish the effective change charged in game.
 
-The Temperate tier 4 estate (`1000194`) adds an `UpgradeCost` block with raw amounts of 10,000 Credits, 10,000 Biopolymers, 6,000 Robots, 8,000 Titanium Plating and two separate Superalloys entries of 10,000 each. Its item costs change from 10 each of `6000480` and `6000482` and 5 of `6000484` to 8 each of `2001399`, `6000480` and `6000482`, plus 5 of `6000484`. Duplicate Superalloys and inherited baseline costs need investigation before assuming what is charged.
+The Temperate tier 4 estate (`1000194`) adds an `UpgradeCost` block with raw amounts of 10,000 Credits, 10,000 Biopolymers, 6,000 Robots, 8,000 Titanium Plating and one Superalloys entry of 10,000. The upstream asset contained two identical Superalloys entries; the fork removes one. Its item costs change from 10 each of `6000480` and `6000482` and 5 of `6000484` to 8 each of `2001399`, `6000480` and `6000482`, plus 5 of `6000484`. The effect of removing the duplicate and the inherited baseline costs still need verification in game.
 
 The Moon Aeroponic Farm (`1000190`) changes the raw credit build-cost field from `40000` to `100000` and adds 20 of rare-resource item `6000484`. The Moon energy module (`1000395`) changes raw Credits from `400000` to `200000`, raw Titanium Plating from `50000` to `25000`, and adds 30 of item `6000484`. These are configuration values, not verified displayed prices. Source: `data/config/game/asset/objects/buildings.xml`, compared with `data17.rda`.
 
@@ -119,7 +119,7 @@ The Tundra tier 1 estate (`7000007`) likewise adds an explicit raw Credit upgrad
 
 ### Existing building graphics and blocking
 
-The Security Department (`1000181`) has two `Blocking` elements in the mod: an empty one and one with ground-decal asset `1000911`. The selected baseline has only the empty element. The effect of duplicate elements on placement needs investigation.
+The upstream Security Department (`1000181`) had two `Blocking` elements: an empty one and one with ground-decal asset `1000911`. The selected baseline has only the empty element. The fork removes the empty duplicate and retains the populated entry; placement behavior remains unverified.
 
 The Rice Farm production module changes to the Rice icon. The Temperate and Moon logistics buildings gain additional Tundra and other-region graphics variations; the Arctic logistics building gains a variation pointing to an event-session harbor configuration. The Arctic Community Center gains an event-session research-lab graphics variation, and the Fireworks Ignitor gains bronze, silver and gold ornamental variations. These are configuration references; appearance, asset availability and selection behavior are not verified.
 
@@ -245,7 +245,7 @@ The English technology descriptions describe Dietary Supplement as reducing agri
 
 ### Permanent station upgrades
 
-The English names linked by the research entries are **Support Structure**, **Shield Reinforcement** and **Workshop Expansion**. Across the five adjacent industry pairs, 25 permanent effect records alter the two kit resource amounts from raw `16384` and `40960` to `229376` and `573444`. Ten effects change shield radius from `1` to `3`. The value `573444` is four units above `140 * 4096`, while the other changed value, `229376`, equals `56 * 4096`; the scale and whether the difference matters remain unverified. Some research entries reference more than one permanent effect, so these records should not be interpreted as the total grant for a completed station without tracing each technology and its unlocks.
+The English names linked by the research entries are **Support Structure**, **Shield Reinforcement** and **Workshop Expansion**. Across the five adjacent industry pairs, 25 permanent effect records alter the two kit resource amounts from raw `16384` and `40960` to `229376` and upstream `573444`. The fork normalizes the link-kit amount to `573440`, which equals `140 * 4096`; the module-kit value `229376` equals `56 * 4096`. Ten effects change shield radius from `1` to `3`. The scaling and whether the four-unit correction affects gameplay remain unverified. Some research entries reference more than one permanent effect, so these records should not be interpreted as the total grant for a completed station without tracing each technology and its unlocks.
 
 The affected research links can be narrowed down further. The table counts changed permanent-effect references in each research asset; it does not prove how the game combines multiple referenced effects.
 
@@ -355,7 +355,7 @@ The mod's English text gives the following names and descriptions to the paired 
 | Effect | Region in configuration | English description, summarized |
 | --- | --- | --- |
 | Fossil Fuel | Tundra | Higher oil yields with greater logistics demand |
-| Wetland | Temperate | Health food requires less input, vitamin production is impaired |
+| Wetland | Temperate | Health Food Manufactory output increases, Vitamin Condenser production is impaired |
 | Fine Vintage | Temperate | Higher vineyard yields, Food Design Workshops use more energy |
 | Deep Water | Arctic | Higher deuterium and methane yields, impaired coral and fishing production |
 | Artifical Intelligence | Moon | Higher cybernetics output, more logistics for production facilities |
@@ -367,17 +367,17 @@ The mod's English text gives the following names and descriptions to the paired 
 | Overclocker | Arctic | Higher Hardware Fabrication Plant output, more workforce for production facilities |
 | Gravitational Field | Moon | Higher gravity compensator production, more manpower for production facilities |
 | Fine Living | Temperate | Lower public-building maintenance, impaired production |
-| Pristine Land | Tundra | Higher moss and drilling yields, more manpower for production facilities |
+| Pristine Land | Tundra | Higher moss and drilling yields, with higher energy use for those facilities |
 | Heavy Snowfall | Arctic | Restricted logistics and increased local production |
 
-The localization contains at least one apparent discrepancy. Pristine Land's description mentions manpower, while its linked subeffect specifies `EnergyPercent` for the Moss Plantation and Drilling Rig. The Wetland definition also points at a Fine Food asset, so its target needs further interpretation. These descriptions should not yet be used as a definitive balance table.
+The upstream Pristine Land description referred to workforce, while its linked subeffect specifies `EnergyPercent` for the Moss Plantation and Drilling Rig. The fork aligns the description with those fields. It also retargets Wetland from the Fine Food good to the Health Food Manufactory and corrects its descriptions. These changes remain unverified in game.
 
 The following pairs have been traced to named building or industry references. The percentages are values in the `FactoryUpgrade` fields. They are configuration findings and have not been tested in game.
 
 | Effect | Main effect | Linked subeffect |
 | --- | --- | --- |
 | Fossil Fuel | +30% output productivity for Drilling Rigs | +1 logistics usage for manufacturing facilities |
-| Wetland | +30% output productivity, target reference `2001254` (Fine Food) | -15% output productivity for Vitamin Condensers |
+| Wetland | +30% output productivity for Health Food Manufactories | -15% output productivity for Vitamin Condensers |
 | Fine Vintage | +30% output productivity for Vineyards | +15% energy maintenance for Food Design Workshops |
 | Deep Water | +30% output productivity for Deuterium Strainers and Methane Extractors | -15% output productivity for Coral Farms and Fishing Harbors |
 | Artifical Intelligence | +30% output productivity for Cybernetics Factories | +1 logistics usage for manufacturing facilities |
@@ -392,18 +392,18 @@ The following pairs have been traced to named building or industry references. T
 | Pristine Land | +30% output productivity for Moss Plantations and Drilling Rigs | +15% energy maintenance for Moss Plantations and Drilling Rigs |
 | Heavy Snowfall | +15% output productivity for manufacturing facilities | +2 logistics usage for manufacturing facilities |
 
-Among these 34 records, 11 positive entries specify raw `OptionalBoost/OutputFactor` `122880`, including Heavy Snowfall; three negative entries specify `-61440` and one specifies `-122880`. How those values interact with the ordinary productivity field is not established.
+Among these 34 records, ten positive entries specify raw `OptionalBoost/OutputFactor` `122880`; Heavy Snowfall now specifies `61440`, consistent with its 15% productivity field. Three negative entries specify `-61440` and one specifies `-122880`. How those values interact with the ordinary productivity field is not established.
 
 Sources are `data/fcp02b/config/game/asset/sector_effects.xml` and the English names in `data/config/game/asset/objects/buildings.xml` and `data/config/gui/texts_english.xml`.
 
-The original English Mineral Drops description mentioned wind yields, while its referenced object `1000214` is Vineyard and the German text describes vineyards. The fork renames the effect Fine Vintage and corrects its English description; it also removes a stray `>` from the effect's metadata. These text and metadata edits do not change its configured target or values. Wetland's main target is a good rather than an identified building. Heavy Snowfall's main effect has a 15% productivity field but an `OptionalBoost/OutputFactor` of `122880`, the same raw value used by the 30% effects. These cases need engine interpretation before treating the displayed descriptions or all numeric fields as equivalent.
+The original English Mineral Drops description mentioned wind yields, while its referenced object `1000214` is Vineyard and the German text describes vineyards. The fork renames the effect Fine Vintage and corrects its English description; it also removes a stray `>` from the effect's metadata. These text and metadata edits do not change its configured target or values. The upstream Wetland target was a good ID; the fork points it to the Health Food Manufactory instead. Heavy Snowfall's original `OptionalBoost/OutputFactor` was `122880` despite its 15% productivity field; the fork changes the raw optional factor to `61440`. These cases still need engine interpretation before treating displayed descriptions or all numeric fields as equivalent.
 
 ## Comparison limitations
 
 The [asset inventory](asset-inventory.md) records the original 364 detected asset records across 45 files, with their changed field paths and baseline archives. After restoring the Rice unlock and removing the ten references, the latest local rerun reports 363 records; the original snapshot remains available locally as `structured-comparison-before-rice-restoration.json`. The revised experimental script keeps nested asset blocks and list items together. It successfully parsed all asset blocks it identified in the compared files, but it does not automatically interpret changes outside those blocks or determine whether an asset moved between files. It compares whole lists rather than pairing every list item by identity. Localization requires a separate comparison, and archive precedence, defaults and units remain to be verified.
 
-An initial English text comparison against the extracted `data18.rda` copy found 147 IDs with different entry lists, including 130 IDs absent from that baseline file. In that original snapshot, three IDs appeared twice with different English text and five entries contained placeholder benefit labels. The fork now resolves the Temperate stock-market duplicate and replaces the five placeholders with industry-specific names. Two conflicting English IDs remain. The comparison counts predate those corrections. See the [fix list](fix-list.md). A targeted extraction found no `texts_english.xml` in the installed `English(US)0.rda` through `English(US)9.rda` archives. File-index precedence has not yet been independently checked, so these counts remain preliminary.
+An initial English text comparison against the extracted `data18.rda` copy found 147 IDs with different entry lists, including 130 IDs absent from that baseline file. In that original snapshot, three IDs appeared twice with different English text and five entries contained placeholder benefit labels. The fork now resolves the Temperate stock-market duplicate and replaces the five placeholders with industry-specific names. The remaining two duplicate IDs were then resolved using their selected base-game UI text-asset context. No duplicate GUIDs were found among English text entries in the local check. The comparison counts predate those corrections. See the [fix list](fix-list.md). A targeted extraction found no `texts_english.xml` in the installed `English(US)0.rda` through `English(US)9.rda` archives. File-index precedence has not yet been independently checked, so these counts remain preliminary.
 
 The English localization also changes the startup text IDs `117360` and `117640` from the selected baseline's health-warning heading and body to the Revolutions heading and attribution shown at launch. This is a text replacement in the compared file. Whether the warning is shown elsewhere at runtime has not been checked.
 
-A separate file-skeleton comparison found changes outside asset blocks in four files: the economy group hierarchy, object file references, properties and sector-effect groups. The mod adds its own configuration file reference, moves four goods definitions between economy groups, changes goods-category lists, and adds sector-effect entries. The properties file also duplicates the Rice ID in a news-ticker list; its impact is recorded in the [fix list](fix-list.md). A full interpretation of group and file-level changes remains open.
+A separate file-skeleton comparison found changes outside asset blocks in four files: the economy group hierarchy, object file references, properties and sector-effect groups. The mod adds its own configuration file reference, moves four goods definitions between economy groups, changes goods-category lists, and adds sector-effect entries. The upstream properties file duplicated Rice and Organic Food in a news-ticker list; the fork removes the two duplicates. A full interpretation of group and file-level changes remains open.

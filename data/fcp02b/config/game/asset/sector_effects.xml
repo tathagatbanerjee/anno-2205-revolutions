@@ -3158,7 +3158,7 @@
                 <BuildingEffect>
                   <AffectedObjects>
                     <Item>
-                      <ObjectOrPool>2001254</ObjectOrPool>
+                      <ObjectOrPool>14100080</ObjectOrPool>
                     </Item>
                   </AffectedObjects>
                   <DescriptionFluff>140001967</DescriptionFluff>
@@ -4290,7 +4290,7 @@
                     <Percental>1</Percental>
                   </OutputProductivityFactor>
                   <OptionalBoost>
-                    <OutputFactor>122880</OutputFactor>
+                    <OutputFactor>61440</OutputFactor>
                   </OptionalBoost>
                 </FactoryUpgrade>
                 <PopulationUpgrade />

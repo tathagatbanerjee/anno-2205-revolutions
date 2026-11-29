@@ -25,7 +25,7 @@ One player reported that the screen did not appear even though the mod was worki
 
 ## Gameplay changes
 
-The mod adds production chains for Organic Food, Fine Food, Sustenance Packs and Thermal Shells. Population requirements change across the Temperate, Arctic, Moon and Tundra regions, including the Frontiers DLC's Synthetics. Orbit workshops have an additional optional Sustenance Packs input, and the mod adds sector effects, buildings and ornaments.
+The mod adds production chains for Organic Food, Fine Food, Sustenance Packs and Thermal Shells. This fork adjusts the Space Nutrition Factory's optional Biocatalysts amount to match comparable food producers; the balance remains untested. Population requirements change across the Temperate, Arctic, Moon and Tundra regions, including the Frontiers DLC's Synthetics. Orbit workshops have an additional optional Sustenance Packs input, and the mod adds sector effects, buildings and ornaments.
 
 The factory unlock configuration lists 200 Workers for Organic Food, 2,500 Operators for Fine Food, 150 Miners for Sustenance Packs and 3,000 Scientists for Thermal Shells. These are global population counters, and other prerequisites may apply.
 
@@ -51,12 +51,12 @@ The [gameplay comparison](working/mod-review/gameplay-comparison.md) documents t
 
 ## Reported issues
 
-The current fork includes XML structure corrections, escaped localization text, and a correction to the Space Nutrition Factory description. All 50 mod XML files pass strict XML parsing, and the corrected asset definitions and decoded localization text were preserved. The changes have not yet been tested in game.
+The current fork includes XML structure corrections, localization fixes, a Wetland target correction and duplicate-field cleanup. All 50 mod XML files pass strict XML parsing. The changes have not yet been tested in game.
 
 - A player reported that a failed solar-panel placement can leave an invisible collision area. They reported that reloading the game cleared it. [Issue #12](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English/issues/12)
 - A player reported mod buildings disappearing from an existing save's build menu while remaining available in a new save. The cause is unconfirmed. [Issue #11](https://github.com/Geniuswas/Anno-2205-Revolutions-Mod-English/issues/11)
-- The corrected Orbit research descriptions have not been verified in game, and the raw link-kit amount has a small unresolved rounding discrepancy. See the [Orbit comparison](working/mod-review/gameplay-comparison.md#orbit).
-- Two English text IDs still have conflicting duplicate entries. Their effects on displayed text are under investigation. See the [fix list](working/mod-review/fix-list.md).
+- The corrected Orbit research descriptions and normalized link-kit amounts have not been verified in game. See the [Orbit comparison](working/mod-review/gameplay-comparison.md#orbit).
+- The corrected English UI text has not yet been verified in game. See the [fix list](working/mod-review/fix-list.md).
 
 ## Uninstall
 

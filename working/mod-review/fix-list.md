@@ -12,10 +12,9 @@ This list tracks issues found in the English Revolutions files and reported by p
 
 ### Duplicate English localization IDs
 
-- **Evidence** - IDs `117907` and `121309` still each have two different English entries. Their wording differs, particularly Manpower Cost versus Employee Administration; the local mod tree has no other direct numeric references to these two IDs.
-- **Change made** - resolved duplicate `14000945` by retaining the mod's Temperate Stock Market name and removing the older Trading Floor entry. That ID belongs to the Temperate stock-market building and is used in its unlock and population-menu references. Its embedded fallback text remains Trading Floor; runtime localization precedence is not verified.
-- **Next investigation** - trace the remaining two IDs through UI resources or engine lookups before selecting a value, and check the displayed stock-market name.
-- **Status** - two duplicate English IDs remain; runtime impact unknown.
+- **Evidence** - upstream English entries for `117907` and `121309` each appeared twice. The selected base-game text assets identify `117907` as the corporation information title and `121309` as the global-bar employee-administration cost row. A selected base-game tooltip explicitly references `121309`.
+- **Change made** - retained one corporation-level entry, standardized as Current Level, and one Employee Administration entry matching the selected base-game text asset. The earlier duplicate `14000945` was resolved separately by retaining Temperate Stock Market.
+- **Status** - no duplicate GUIDs remain among English text entries found by the local check. Actual UI wording and localization precedence remain unverified in game.
 
 ### Orbit ornament description implies expertise production
 
@@ -31,9 +30,9 @@ This list tracks issues found in the English Revolutions files and reported by p
 
 ### Space Nutrition Factory descriptions disagree with its inputs
 
-- **Evidence** — factory `14100082` lists Organic Food and `MoonCrops`, but its `BuildingDescriptionText` points to `14500082`, whose original text said Organic Food and Moon Ice. Another text entry, `103482`, mentions Rice and Moon Ice, but its relationship to this factory is unconfirmed.
-- **Next investigation** — verify that the corrected description is displayed by the game and investigate whether text ID `103482` is used for this building. The `MoonCrops` good maps to Moon Crops in English and Monderträge in German.
-- **Status** — English and German text `14500082` now refers to Moon Crops. The text change has not been tested in game.
+- **Evidence** - factory `14100082` directly references description `14500082`, whose original text said Moon Ice despite the configured Moon Crops input. The fork corrected this description in English and German.
+- **Other text** - `103482` is unchanged from the selected base-game English and German text and is identified by the extracted game text asset as a Vacuum packing station object-menu description. No reference from the mod's Space Nutrition Factory to that ID was found. Its original wording is retained; other engine or unextracted uses cannot be ruled out.
+- **Status** - directly referenced description corrected; actual game display remains unverified.
 
 ### Installation check and localization precedence
 
@@ -49,11 +48,11 @@ This list tracks issues found in the English Revolutions files and reported by p
 
 ## Sector effects
 
-### Pristine Land description disagrees with configured target and upkeep
+### Pristine Land description disagreed with configured upkeep
 
-- **Evidence** — the English description mentions extra manpower for production facilities. The linked effect specifies +15% energy maintenance for Moss Plantations and Drilling Rigs.
-- **Next investigation** — determine intended behavior from the original mod's data and engine semantics before changing the description or values.
-- **Status** — discrepancy confirmed in files; intended fix unresolved.
+- **Evidence** - the original English and German descriptions mentioned workforce for all production facilities, while the linked effect specifies +15% energy maintenance for Moss Plantations and Drilling Rigs.
+- **Change made** - updated both descriptions to match the configured targets and energy field. The gameplay values were not changed.
+- **Status** - description aligned with the files; original intent and game behavior remain unverified.
 
 ### Fine Vintage description and target differed
 
@@ -69,15 +68,15 @@ This list tracks issues found in the English Revolutions files and reported by p
 
 ### Wetland uses a goods ID as its effect target
 
-- **Evidence** — its main effect refers to `2001254`, identified as Fine Food, through `ObjectOrPool`.
-- **Next investigation** — establish whether the engine accepts goods IDs in this field and whether the intended target is a factory or an object pool.
-- **Status** — suspicious configuration; engine behavior unknown.
+- **Evidence** - the original main effect referred to Fine Food good `2001254` through `ObjectOrPool`, while its German description named the Sushi Manufactory, called the Health Food Manufactory in English. That factory, `14100080`, is the only Fine Food factory found in the 50 mod XML files. Among the 114 sector-effect object references inspected, this was the only target that resolved to a Goods asset.
+- **Change made** - changed the main target to factory `14100080` and corrected both descriptions to say its output increases. The linked Vitamin Condenser effect is unchanged.
+- **Status** - configuration corrected based on the available definitions; in-game effect remains unverified.
 
-### Heavy Snowfall productivity values differ
+### Heavy Snowfall productivity values differed
 
-- **Evidence** — the main effect specifies a 15% `OutputProductivityFactor` and raw `OptionalBoost/OutputFactor` of `122880`, which also appears in 30% effects.
-- **Next investigation** — establish how both fields are applied before changing either value.
-- **Status** — discrepancy observed in files; impact unknown.
+- **Evidence** - upstream `OutputProductivityFactor` is 15%, while `OptionalBoost/OutputFactor` was raw `122880`. In the selected sector-effect comparison, all 54 other modded pairs and all 40 baseline pairs used a raw factor equal to the percentage multiplied by 4096.
+- **Change made** - set the raw optional factor to `61440`, consistent with 15%, retaining the primary 15% field and linked logistics effect.
+- **Status** - fields made consistent with the observed pattern; engine interpretation and in-game result remain unverified.
 
 ## Configuration cleanup
 
@@ -87,17 +86,17 @@ This list tracks issues found in the English Revolutions files and reported by p
 - **Next investigation** - map each file to its include and intended nesting, identify all errors rather than just the first, and determine a minimal correction. Check the game loader before assuming any particular reported issue is caused by these errors.
 - **Status** - container cleanup applied to 14 included files; production groups were aligned with the base-game hierarchy, and bare ampersands were escaped in both localization files. All 50 mod XML files now pass both XML parsers. Captured asset blocks and decoded localization text were preserved. Game-loader impact remains unverified.
 
-### Orbit link-kit raw amount is slightly above the apparent round value
+### Orbit link-kit raw amount was slightly above the apparent round value
 
-- **Evidence** - 25 Orbit permanent effects set resource `12000055` to raw `573444`. This is four units above `140 * 4096`; the German description says 140 connectors, and the same effects use `229376` for the other kit, equal to `56 * 4096`.
-- **Next investigation** - establish the resource scale, rounding and intended value before changing all 25 occurrences. The difference may have no visible effect.
-- **Status** - configuration discrepancy identified; a defect and its impact are not established.
+- **Evidence** - 25 upstream effects specify raw `573444` for the Orbital Link Kit, four above `140 * 4096`. The selected baseline uses `40960` for ten links, the other changed kit field is `229376` for 56, and German text describes 140 links.
+- **Change made** - set all 25 link-kit entries to `573440`, exactly `140 * 4096`, leaving the other resource and research fields unchanged.
+- **Status** - raw values normalized to the supported pattern; scaling, rounding and in-game result remain unverified.
 
 ### Space Nutrition Factory optional input is unusually high
 
-- **Evidence** - factory `14100082` specifies Biocatalysts optional-input amount `1024000`. The other two new Biocatalysts factories and the selected base-game Aeroponic Farm and Space Galley each specify `68263`.
-- **Next investigation** - establish how the engine interprets optional input amounts and compare intended production balance before changing the value.
-- **Status** - discrepancy confirmed in files; it may be intentional and its impact is unverified.
+- **Evidence** - upstream factory `14100082` specifies a raw Biocatalysts amount of `1024000`. The two other new Biocatalysts factories and the selected base-game Aeroponic Farm and Space Galley use `68263`. Base-game buildings use a range of amounts, including larger values, so the intended balance cannot be established from the number alone.
+- **Change made** - set the factory's raw Biocatalysts amount to `68263` as a consistent starting point with those comparable food factories, at the user's request. This is a balance choice, not a verified upstream correction.
+- **Status** - configuration updated; displayed consumption, productivity and balance remain untested in game.
 
 ### Rice removed from the Temperate settlement unlock action
 
@@ -113,22 +112,21 @@ This list tracks issues found in the English Revolutions files and reported by p
 
 ### Duplicate Security Department blocking elements
 
-- **Evidence** - the Temperate Security Department asset `1000181` contains two `Blocking` elements: one empty and one with ground-decal asset `1000911`. The selected baseline has only the empty element.
-- **Next investigation** - determine the loader and schema behavior for duplicate elements, and compare the placement and decal definition before merging or removing one. No connection to the reported solar-panel issue has been established.
-- **Status** - duplicate confirmed in files; placement impact unknown.
+- **Evidence** - upstream Security Department `1000181` contained two `Blocking` elements: one empty and one with ground-decal asset `1000911`. The selected baseline had only the empty element. Among the 50 mod XML files and 31 selected same-path baseline files checked, this was the only asset with duplicate direct `Blocking` elements.
+- **Change made** - removed the empty duplicate and retained the populated ground-decal definition.
+- **Status** - duplicate removed and statically checked; runtime placement and the loader's former behavior remain unverified.
 
 ### Duplicate Superalloys upgrade cost on the Temperate tier 4 estate
 
-- **Evidence** - residence `1000194` has two `Superalloys` elements, each with amount `10000`, inside the same `UpgradeCost` block. The selected baseline asset has no corresponding block.
-- **Related records** - the preceding Temperate estate tiers each use a single Superalloys element where one is present: tier 2 has raw `4000` and tier 3 has `8000`. The selected baseline tier 4 estate has no `UpgradeCost` block, so it does not reveal the intended tier 4 materials or amount.
-- **Next investigation** - establish the XML schema and loader behavior, then determine whether one entry is accidental or another good was intended before changing it.
-- **Status** - duplicate confirmed in files; the effective charged cost is unknown.
+- **Evidence** - upstream residence `1000194` contained two identical `Superalloys` elements, each with raw amount `10000`, inside one `UpgradeCost` block. The preceding estate tiers specify one element, and no other repeated upgrade-cost Superalloys field was found across the 50 mod XML files or 31 selected baseline files.
+- **Change made** - removed one identical duplicate, retaining a single raw `10000` entry. The user chose to remove the duplicate.
+- **Status** - duplicate removed and statically checked. If the game previously summed duplicate fields, the effective cost could change; actual loader behavior and in-game cost remain unverified.
 
-### Duplicate rice entry in news-ticker goods
+### Duplicate goods in news-ticker list
 
-- **Evidence** — `data/config/game/asset/properties.xml` lists Rice (`2001002`) twice in `GoodsCategories/NewsTickerGoods`. The extracted `data18.rda` baseline has one entry.
-- **Next investigation** — check whether the game deduplicates the list or uses entries as weights before removing either entry.
-- **Status** — duplicate confirmed in files; runtime impact unknown.
+- **Evidence** - upstream `NewsTickerGoods` lists both Rice (`2001002`) and Organic Food (`2001004`) twice. In each case an annotated entry duplicates a later entry. The selected baseline lists each once.
+- **Change made** - removed the two annotated duplicates and retained one of each. The resulting goods sequence matches the selected baseline list.
+- **Status** - list cleaned and statically checked. The original loader's deduplication or weighting behavior remains unknown.
 
 ## Reported gameplay issues
 
